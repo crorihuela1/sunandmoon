@@ -1,0 +1,448 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T21:02:17.030729Z",
+  "pillar_of_day": "behind_the_scenes",
+  "active_platforms": [
+    "meta_facebook",
+    "meta_instagram"
+  ],
+  "inactive_platforms": [
+    "google_business_profile",
+    "linkedin",
+    "nextdoor",
+    "pinterest",
+    "threads",
+    "tiktok",
+    "x_twitter",
+    "youtube"
+  ],
+  "open_windows": [
+    {
+      "unit": "sun",
+      "start": "2026-12-05",
+      "end": "2027-02-18",
+      "nights": 75,
+      "score": 113,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-05",
+      "end": "2027-01-01",
+      "nights": 27,
+      "score": 66,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "full",
+      "start": "2026-12-05",
+      "end": "2027-01-01",
+      "nights": 27,
+      "score": 66,
+      "kind": "window",
+      "event_title": ""
+    }
+  ],
+  "top_stays": [
+    {
+      "unit": "sun",
+      "start": "2026-12-30",
+      "end": "2027-01-02",
+      "nights": 3,
+      "score": 17,
+      "kind": "event_stay",
+      "event_title": "New Year's Eve in Seaside"
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "nights": 3,
+      "score": 16,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-31",
+      "end": "2027-01-03",
+      "nights": 3,
+      "score": 16,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "nights": 3,
+      "score": 16,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "full",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "nights": 3,
+      "score": 16,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-24",
+      "end": "2026-12-28",
+      "nights": 4,
+      "score": 16,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-31",
+      "end": "2027-01-04",
+      "nights": 4,
+      "score": 16,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-24",
+      "end": "2026-12-28",
+      "nights": 4,
+      "score": 16,
+      "kind": "long_weekend",
+      "event_title": ""
+    }
+  ],
+  "upcoming_events": [
+    {
+      "title": "Seaside Holiday Market",
+      "start": "2026-12-05T00:00:00",
+      "end": "2026-12-06T00:00:00",
+      "description": "Local makers and gift vendors set up in Central Square Saturday 9 AM\u20134 PM and Sunday 10 AM\u20134 PM, kicking off the holiday season on 30A. Free and open to all \u00b7 5-min walk or drive.",
+      "location": "Seaside",
+      "url": "https://seasidefl.com/event/seaside-holiday-market",
+      "recurring": ""
+    },
+    {
+      "title": "Caf\u00e9 Thirty-A Christmas Charity Ball",
+      "start": "2026-12-05T00:00:00",
+      "end": "2026-12-05T00:00:00",
+      "description": "Black-tie-optional benefit for Caring & Sharing of South Walton, 6\u201310 PM at the restaurant, with dinner and a live and silent auction \u00b7 5-min drive",
+      "location": "Seagrove Beach",
+      "url": "https://sowal.com/node/157949",
+      "recurring": ""
+    },
+    {
+      "title": "Christmas Candlelight Open House & Luminaries",
+      "start": "2026-12-05T00:00:00",
+      "end": "2026-12-05T00:00:00",
+      "description": "Park grounds glow with luminaries and holiday lights and live music plays near the Wesley House, 5\u20138 PM \u00b7 10-min drive",
+      "location": "Eden Gardens State Park",
+      "url": "https://30a.com/events/christmas-candlelight-open-house-luminaries/",
+      "recurring": ""
+    },
+    {
+      "title": "Christmas Village & Santa Visits",
+      "start": "2026-12-12T00:00:00",
+      "end": "2026-12-23T00:00:00",
+      "description": "Santa greets kids in the Christmas Village each evening, 4\u20136 PM, Dec 12 through Dec 23, free and open to all \u00b7 5-min walk or drive",
+      "location": "Seaside",
+      "url": "https://seasidefl.com/news/holidays/",
+      "recurring": ""
+    },
+    {
+      "title": "New Year's Eve in Seaside",
+      "start": "2026-12-31T00:00:00",
+      "end": "2026-12-31T00:00:00",
+      "description": "Central Square's family celebration runs 4\u20139 PM with arts and crafts and face painting, live music from 5:30 PM, and fireworks at 9 PM \u00b7 5-min walk or drive",
+      "location": "Seaside",
+      "url": "https://seasidefl.com/news/holidays/",
+      "recurring": ""
+    },
+    {
+      "title": "Baytowne Wharf New Year's Eve Countdown",
+      "start": "2026-12-31T00:00:00",
+      "end": "2026-12-31T00:00:00",
+      "description": "The Village of Baytowne Wharf rings in 2027 with family-friendly live music from 6 PM, a fireworks show at 8 PM, a drone show over the lagoon, and a midnight fireworks finale \u00b7 35-min drive west",
+      "location": "Sandestin",
+      "url": "https://www.sandestin.com/things-to-do/events/baytowne-nye-countdown",
+      "recurring": ""
+    },
+    {
+      "title": "30A Songwriters Festival",
+      "start": "2027-01-15T00:00:00",
+      "end": "2027-01-18T00:00:00",
+      "description": "18th annual \u00b7 MLK weekend \u00b7 songwriters across 30A's intimate listening rooms in Seaside, Rosemary, Alys, WaterColor, Grayton and more, with headliners including St. Paul & The Broken Bones, Gillian Welch & David Rawlings, and S.G. Goodman \u00b7 benefits the Cultural Arts Alliance \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://www.30asongwritersfestival.com/",
+      "recurring": ""
+    },
+    {
+      "title": "Seaside Farmers Market",
+      "start": "2026-12-05T00:00:00",
+      "end": null,
+      "description": "Year-Round \u00b7 Sat 9\u20131 \u00b7 Saturdays year-round, 9 AM\u20131 PM at the Seaside Amphitheater, with a second Tuesday market added each June and July \u00b7 local growers, artisan cheeses and breads, craft chefs, and live acoustic music \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://30a.com/locations/seaside-farmers-market/",
+      "recurring": "Sat"
+    },
+    {
+      "title": "30A Farmers' Market",
+      "start": "2026-12-06T00:00:00",
+      "end": null,
+      "description": "Year-Round \u00b7 Sun 9\u20131 \u00b7 About 30 vendors on Barrett Square every Sunday, 9 AM\u20131 PM \u2014 local produce and micro-greens, Gulf seafood off the boat, artisan breads and sweets, grass-fed beef, tupelo honey \u00b7 pet-friendly \u00b7 a great Sunday-morning outing \u00b7 15-min drive east",
+      "location": "Rosemary Beach",
+      "url": "https://www.visitsouthwalton.com/events/30a-farmers-market-rosemary-beach",
+      "recurring": "Sun"
+    },
+    {
+      "title": "Sounds of Seaside Concert Series",
+      "start": "2026-12-09T00:00:00",
+      "end": null,
+      "description": "Through Dec 30 \u00b7 Wed 4\u20136 PM \u00b7 Free Wednesday-evening concerts on the Seaside Amphitheater lawn, 4\u20136 PM, running through the holidays with Flow Tribe closing out the year Dec 30 \u00b7 free and open to all ages \u00b7 bring blankets and chairs, snacks and drinks welcome \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://seasidefl.com/events/",
+      "recurring": "Wed"
+    }
+  ],
+  "new_bookings": [
+    {
+      "unit": "sun",
+      "start": "2027-03-07",
+      "end": "2027-03-08"
+    },
+    {
+      "unit": "full",
+      "start": "2027-03-07",
+      "end": "2027-03-08"
+    }
+  ],
+  "briefs": [
+    {
+      "id": "avail-full-2026-12-05",
+      "pillar": "availability_spotlight",
+      "unit": "full",
+      "unit_label": "The whole property",
+      "unit_angle": "both cottages together \u2014 six bedrooms, one address, room for sixteen",
+      "open_dates": "Sat Dec 5 \u2013 Mon 7 (3 nights)",
+      "window": {
+        "unit": "full",
+        "start": "2026-12-05",
+        "end": "2026-12-08",
+        "nights": 3,
+        "score": 13,
+        "kind": "event_stay",
+        "event_title": "Seaside Holiday Market"
+      },
+      "event": null,
+      "event_summary": null,
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/images/both-cottages.jpg",
+      "alt_text": "Golden Sun and Blue Moon side by side on Crystal Court, seen from the street under palms.",
+      "photo_shows": "both cottages from the street",
+      "copy": {
+        "instagram": "Both cottages are open this weekend \u2014 Sat Dec 5 through Mon Dec 7, three nights.\n\nSix bedrooms, four baths, sixteen people, one address on Crystal Court.\n\nSeaside and its Holiday Market are five minutes by car, and the beach access is a three-minute walk.\n\nBook direct \u2014 link in bio.",
+        "facebook": "Golden Sun and Blue Moon are both open Sat Dec 5 \u2013 Mon Dec 7, three nights side by side on the same quiet lane: six bedrooms, four baths, room for sixteen, with Seaside and its Holiday Market five minutes up the road. Live availability and real prices at https://book.sunandmoon30a.com"
+      },
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #FloridaPanhandle #WeekendGetaway #VacationRental #BeachHouse",
+      "copy_source": "claude"
+    },
+    {
+      "id": "evergreen-behind_the_scenes-739955",
+      "pillar": "behind_the_scenes",
+      "prompt": "Show the ritual: how the cottages get ready for guests \u2014 one detail, one photo, one sentence of why it matters.",
+      "media_url": "https://sunandmoon30a.com/images/sunset-seagrove.jpg",
+      "alt_text": "An adult and child silhouetted on the beach at sunset, the sun low over the Gulf.",
+      "photo_shows": "the beach at sunset",
+      "copy": {
+        "instagram": "Show the ritual: how the cottages get ready for guests \u2014 one detail, one photo, one sentence of why it matters.",
+        "facebook": "Show the ritual: how the cottages get ready for guests \u2014 one detail, one photo, one sentence of why it matters."
+      },
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #FloridaPanhandle #WeekendGetaway #VacationRental #BeachHouse",
+      "needs_human_media": true
+    },
+    {
+      "id": "event-739955-2026-12-12-christmas-village-&-sant",
+      "pillar": "local_events",
+      "event": {
+        "title": "Christmas Village & Santa Visits",
+        "start": "2026-12-12T00:00:00",
+        "end": "2026-12-23T00:00:00",
+        "description": "Santa greets kids in the Christmas Village each evening, 4\u20136 PM, Dec 12 through Dec 23, free and open to all \u00b7 5-min walk or drive",
+        "location": "Seaside",
+        "url": "https://seasidefl.com/news/holidays/",
+        "recurring": ""
+      },
+      "event_summary": "Christmas Village & Santa Visits, Dec 12\u201323",
+      "unit": null,
+      "unit_label": null,
+      "open_dates": null,
+      "window": null,
+      "media_url": "https://sunandmoon30a.com/images/aerial-30a.jpg",
+      "alt_text": "Aerial view of the 30A shoreline with a coastal dune lake meeting the white sand.",
+      "photo_shows": "the coast and a coastal dune lake from the air",
+      "copy": {
+        "instagram": "Christmas Village in Seaside, Dec 12\u201323.\n\nSanta greets kids each evening from 4 to 6, free and open to all, five minutes from Crystal Court by car.\n\nSave the date and keep an eye on the calendar for December nights.\n\nLink in bio.",
+        "facebook": "Seaside's Christmas Village runs Dec 12\u201323, with Santa greeting kids every evening from 4 to 6 \u2014 free, open to all, and five minutes from our door. Save the date and watch the December calendar at https://book.sunandmoon30a.com"
+      },
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #FloridaPanhandle #WeekendGetaway #VacationRental #BeachHouse",
+      "copy_source": "claude"
+    }
+  ],
+  "posts": [
+    {
+      "platform": "meta_instagram",
+      "id": "avail-full-2026-12-05",
+      "pillar": "availability_spotlight",
+      "unit": "full",
+      "unit_label": "The whole property",
+      "unit_angle": "both cottages together \u2014 six bedrooms, one address, room for sixteen",
+      "open_dates": "Sat Dec 5 \u2013 Mon 7 (3 nights)",
+      "window": {
+        "unit": "full",
+        "start": "2026-12-05",
+        "end": "2026-12-08",
+        "nights": 3,
+        "score": 13,
+        "kind": "event_stay",
+        "event_title": "Seaside Holiday Market"
+      },
+      "event": null,
+      "event_summary": null,
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/images/both-cottages.jpg",
+      "alt_text": "Golden Sun and Blue Moon side by side on Crystal Court, seen from the street under palms.",
+      "photo_shows": "both cottages from the street",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #FloridaPanhandle #WeekendGetaway #VacationRental #BeachHouse",
+      "copy_source": "claude",
+      "copy": "Both cottages are open this weekend \u2014 Sat Dec 5 through Mon Dec 7, three nights.\n\nSix bedrooms, four baths, sixteen people, one address on Crystal Court.\n\nSeaside and its Holiday Market are five minutes by car, and the beach access is a three-minute walk.\n\nBook direct \u2014 link in bio."
+    },
+    {
+      "platform": "meta_instagram",
+      "id": "evergreen-behind_the_scenes-739955",
+      "pillar": "behind_the_scenes",
+      "prompt": "Show the ritual: how the cottages get ready for guests \u2014 one detail, one photo, one sentence of why it matters.",
+      "media_url": "https://sunandmoon30a.com/images/sunset-seagrove.jpg",
+      "alt_text": "An adult and child silhouetted on the beach at sunset, the sun low over the Gulf.",
+      "photo_shows": "the beach at sunset",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #FloridaPanhandle #WeekendGetaway #VacationRental #BeachHouse",
+      "needs_human_media": true,
+      "copy": "Show the ritual: how the cottages get ready for guests \u2014 one detail, one photo, one sentence of why it matters."
+    },
+    {
+      "platform": "meta_instagram",
+      "id": "event-739955-2026-12-12-christmas-village-&-sant",
+      "pillar": "local_events",
+      "event": {
+        "title": "Christmas Village & Santa Visits",
+        "start": "2026-12-12T00:00:00",
+        "end": "2026-12-23T00:00:00",
+        "description": "Santa greets kids in the Christmas Village each evening, 4\u20136 PM, Dec 12 through Dec 23, free and open to all \u00b7 5-min walk or drive",
+        "location": "Seaside",
+        "url": "https://seasidefl.com/news/holidays/",
+        "recurring": ""
+      },
+      "event_summary": "Christmas Village & Santa Visits, Dec 12\u201323",
+      "unit": null,
+      "unit_label": null,
+      "open_dates": null,
+      "window": null,
+      "media_url": "https://sunandmoon30a.com/images/aerial-30a.jpg",
+      "alt_text": "Aerial view of the 30A shoreline with a coastal dune lake meeting the white sand.",
+      "photo_shows": "the coast and a coastal dune lake from the air",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #FloridaPanhandle #WeekendGetaway #VacationRental #BeachHouse",
+      "copy_source": "claude",
+      "copy": "Christmas Village in Seaside, Dec 12\u201323.\n\nSanta greets kids each evening from 4 to 6, free and open to all, five minutes from Crystal Court by car.\n\nSave the date and keep an eye on the calendar for December nights.\n\nLink in bio."
+    },
+    {
+      "platform": "meta_facebook",
+      "id": "avail-full-2026-12-05",
+      "pillar": "availability_spotlight",
+      "unit": "full",
+      "unit_label": "The whole property",
+      "unit_angle": "both cottages together \u2014 six bedrooms, one address, room for sixteen",
+      "open_dates": "Sat Dec 5 \u2013 Mon 7 (3 nights)",
+      "window": {
+        "unit": "full",
+        "start": "2026-12-05",
+        "end": "2026-12-08",
+        "nights": 3,
+        "score": 13,
+        "kind": "event_stay",
+        "event_title": "Seaside Holiday Market"
+      },
+      "event": null,
+      "event_summary": null,
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/images/both-cottages.jpg",
+      "alt_text": "Golden Sun and Blue Moon side by side on Crystal Court, seen from the street under palms.",
+      "photo_shows": "both cottages from the street",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #FloridaPanhandle #WeekendGetaway #VacationRental #BeachHouse",
+      "copy_source": "claude",
+      "copy": "Golden Sun and Blue Moon are both open Sat Dec 5 \u2013 Mon Dec 7, three nights side by side on the same quiet lane: six bedrooms, four baths, room for sixteen, with Seaside and its Holiday Market five minutes up the road. Live availability and real prices at https://book.sunandmoon30a.com"
+    },
+    {
+      "platform": "meta_facebook",
+      "id": "evergreen-behind_the_scenes-739955",
+      "pillar": "behind_the_scenes",
+      "prompt": "Show the ritual: how the cottages get ready for guests \u2014 one detail, one photo, one sentence of why it matters.",
+      "media_url": "https://sunandmoon30a.com/images/sunset-seagrove.jpg",
+      "alt_text": "An adult and child silhouetted on the beach at sunset, the sun low over the Gulf.",
+      "photo_shows": "the beach at sunset",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #FloridaPanhandle #WeekendGetaway #VacationRental #BeachHouse",
+      "needs_human_media": true,
+      "copy": "Show the ritual: how the cottages get ready for guests \u2014 one detail, one photo, one sentence of why it matters."
+    },
+    {
+      "platform": "meta_facebook",
+      "id": "event-739955-2026-12-12-christmas-village-&-sant",
+      "pillar": "local_events",
+      "event": {
+        "title": "Christmas Village & Santa Visits",
+        "start": "2026-12-12T00:00:00",
+        "end": "2026-12-23T00:00:00",
+        "description": "Santa greets kids in the Christmas Village each evening, 4\u20136 PM, Dec 12 through Dec 23, free and open to all \u00b7 5-min walk or drive",
+        "location": "Seaside",
+        "url": "https://seasidefl.com/news/holidays/",
+        "recurring": ""
+      },
+      "event_summary": "Christmas Village & Santa Visits, Dec 12\u201323",
+      "unit": null,
+      "unit_label": null,
+      "open_dates": null,
+      "window": null,
+      "media_url": "https://sunandmoon30a.com/images/aerial-30a.jpg",
+      "alt_text": "Aerial view of the 30A shoreline with a coastal dune lake meeting the white sand.",
+      "photo_shows": "the coast and a coastal dune lake from the air",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #FloridaPanhandle #WeekendGetaway #VacationRental #BeachHouse",
+      "copy_source": "claude",
+      "copy": "Seaside's Christmas Village runs Dec 12\u201323, with Santa greeting kids every evening from 4 to 6 \u2014 free, open to all, and five minutes from our door. Save the date and watch the December calendar at https://book.sunandmoon30a.com"
+    }
+  ],
+  "busy_map": {
+    "sun": [
+      [
+        "2027-02-20",
+        "2027-03-08"
+      ]
+    ],
+    "moon": [
+      [
+        "2027-01-01",
+        "2027-03-01"
+      ]
+    ],
+    "full": [
+      [
+        "2027-01-01",
+        "2027-03-08"
+      ]
+    ]
+  }
+}
