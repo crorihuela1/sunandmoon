@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T02:42:40.110725Z",
+  "generated_at": "2026-12-08T23:51:25.456430Z",
   "pillar_of_day": "local_events",
   "active_platforms": [
     "meta_facebook",
@@ -184,18 +184,7 @@
       "recurring": "Sun"
     }
   ],
-  "new_bookings": [
-    {
-      "unit": "sun",
-      "start": "2027-03-09",
-      "end": "2027-03-11"
-    },
-    {
-      "unit": "full",
-      "start": "2027-03-09",
-      "end": "2027-03-11"
-    }
-  ],
+  "new_bookings": [],
   "briefs": [
     {
       "id": "event-739958-2026-12-31-baytowne-wharf-new-year'",
@@ -214,12 +203,12 @@
       "unit_label": null,
       "open_dates": null,
       "window": null,
-      "media_url": "https://sunandmoon30a.com/images/aerial-30a.jpg",
-      "alt_text": "Aerial view of the 30A shoreline with a coastal dune lake meeting the white sand.",
-      "photo_shows": "the coast and a coastal dune lake from the air",
+      "media_url": "https://sunandmoon30a.com/images/both-cottages.jpg",
+      "alt_text": "Golden Sun and Blue Moon side by side on Crystal Court, seen from the street under palms.",
+      "photo_shows": "both cottages from the street",
       "copy": {
-        "instagram": "Baytowne Wharf counts 2027 in on Thu Dec 31 \u2014 live music from 6, fireworks at 8, a drone show over the lagoon, then one more round at midnight.\n\nIt's a 35-minute drive west from our lane in Seagrove.\n\nEarly fireworks for the little ones, quiet porch light waiting when you get back.\n\nSave the date and keep an eye on the calendar \u2014 link in bio.",
-        "facebook": "The Village of Baytowne Wharf rings in 2027 on Thursday, December 31 with live music from 6 PM, fireworks at 8, a drone show over the lagoon and a midnight finale \u2014 about a 35-minute drive west from Crystal Court. Save the date, and watch the calendar for New Year's week at book.sunandmoon30a.com."
+        "instagram": "Baytowne Wharf counts 2027 in on Thu Dec 31 \u2014 live music from 6, fireworks at 8 for the kids who won't make midnight, a drone show over the lagoon, then fireworks again at twelve.\n\nIt's a 35-minute drive west from Crystal Court.\n\nTwo cottages side by side, one quiet lane in Seagrove \u2014 save the date and keep an eye on the calendar, link in bio.",
+        "facebook": "The Village of Baytowne Wharf rings in 2027 on Thursday, December 31 \u2014 family-friendly live music from 6 PM, an 8 PM fireworks show, a drone show over the lagoon and a midnight finale, about 35 minutes west of us. Golden Sun and Blue Moon sit side by side on the same quiet Seagrove lane, so mark the date and watch the calendar at https://book.sunandmoon30a.com for live availability."
       },
       "hashtags": "#SunAndMoon30A #StayWithTheSky #BeachHouse #GulfCoast #30A #30Aliving #BaytowneWharf #NewYearsEve #SeagroveBeach",
       "copy_source": "claude"
@@ -244,12 +233,12 @@
       "unit_label": null,
       "open_dates": null,
       "window": null,
-      "media_url": "https://sunandmoon30a.com/images/aerial-30a.jpg",
-      "alt_text": "Aerial view of the 30A shoreline with a coastal dune lake meeting the white sand.",
-      "photo_shows": "the coast and a coastal dune lake from the air",
+      "media_url": "https://sunandmoon30a.com/images/both-cottages.jpg",
+      "alt_text": "Golden Sun and Blue Moon side by side on Crystal Court, seen from the street under palms.",
+      "photo_shows": "both cottages from the street",
       "hashtags": "#SunAndMoon30A #StayWithTheSky #BeachHouse #GulfCoast #30A #30Aliving #BaytowneWharf #NewYearsEve #SeagroveBeach",
       "copy_source": "claude",
-      "copy": "Baytowne Wharf counts 2027 in on Thu Dec 31 \u2014 live music from 6, fireworks at 8, a drone show over the lagoon, then one more round at midnight.\n\nIt's a 35-minute drive west from our lane in Seagrove.\n\nEarly fireworks for the little ones, quiet porch light waiting when you get back.\n\nSave the date and keep an eye on the calendar \u2014 link in bio."
+      "copy": "Baytowne Wharf counts 2027 in on Thu Dec 31 \u2014 live music from 6, fireworks at 8 for the kids who won't make midnight, a drone show over the lagoon, then fireworks again at twelve.\n\nIt's a 35-minute drive west from Crystal Court.\n\nTwo cottages side by side, one quiet lane in Seagrove \u2014 save the date and keep an eye on the calendar, link in bio."
     },
     {
       "platform": "meta_facebook",
@@ -269,12 +258,12 @@
       "unit_label": null,
       "open_dates": null,
       "window": null,
-      "media_url": "https://sunandmoon30a.com/images/aerial-30a.jpg",
-      "alt_text": "Aerial view of the 30A shoreline with a coastal dune lake meeting the white sand.",
-      "photo_shows": "the coast and a coastal dune lake from the air",
+      "media_url": "https://sunandmoon30a.com/images/both-cottages.jpg",
+      "alt_text": "Golden Sun and Blue Moon side by side on Crystal Court, seen from the street under palms.",
+      "photo_shows": "both cottages from the street",
       "hashtags": "#SunAndMoon30A #StayWithTheSky #BeachHouse #GulfCoast #30A #30Aliving #BaytowneWharf #NewYearsEve #SeagroveBeach",
       "copy_source": "claude",
-      "copy": "The Village of Baytowne Wharf rings in 2027 on Thursday, December 31 with live music from 6 PM, fireworks at 8, a drone show over the lagoon and a midnight finale \u2014 about a 35-minute drive west from Crystal Court. Save the date, and watch the calendar for New Year's week at book.sunandmoon30a.com."
+      "copy": "The Village of Baytowne Wharf rings in 2027 on Thursday, December 31 \u2014 family-friendly live music from 6 PM, an 8 PM fireworks show, a drone show over the lagoon and a midnight finale, about 35 minutes west of us. Golden Sun and Blue Moon sit side by side on the same quiet Seagrove lane, so mark the date and watch the calendar at https://book.sunandmoon30a.com for live availability."
     }
   ],
   "busy_map": {
