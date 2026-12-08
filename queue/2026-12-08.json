@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T02:42:40.110725Z",
+  "pillar_of_day": "local_events",
+  "active_platforms": [
+    "meta_facebook",
+    "meta_instagram"
+  ],
+  "inactive_platforms": [
+    "google_business_profile",
+    "linkedin",
+    "nextdoor",
+    "pinterest",
+    "threads",
+    "tiktok",
+    "x_twitter",
+    "youtube"
+  ],
+  "open_windows": [
+    {
+      "unit": "sun",
+      "start": "2026-12-08",
+      "end": "2027-02-20",
+      "nights": 74,
+      "score": 113,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-08",
+      "end": "2027-01-01",
+      "nights": 24,
+      "score": 63,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "full",
+      "start": "2026-12-08",
+      "end": "2027-01-01",
+      "nights": 24,
+      "score": 63,
+      "kind": "window",
+      "event_title": ""
+    }
+  ],
+  "top_stays": [
+    {
+      "unit": "sun",
+      "start": "2026-12-30",
+      "end": "2027-01-02",
+      "nights": 3,
+      "score": 17,
+      "kind": "event_stay",
+      "event_title": "New Year's Eve in Seaside"
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "nights": 3,
+      "score": 16,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-31",
+      "end": "2027-01-03",
+      "nights": 3,
+      "score": 16,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "nights": 3,
+      "score": 16,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "full",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "nights": 3,
+      "score": 16,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-24",
+      "end": "2026-12-28",
+      "nights": 4,
+      "score": 16,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-31",
+      "end": "2027-01-04",
+      "nights": 4,
+      "score": 16,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-24",
+      "end": "2026-12-28",
+      "nights": 4,
+      "score": 16,
+      "kind": "long_weekend",
+      "event_title": ""
+    }
+  ],
+  "upcoming_events": [
+    {
+      "title": "Christmas Village & Santa Visits",
+      "start": "2026-12-12T00:00:00",
+      "end": "2026-12-23T00:00:00",
+      "description": "Santa holds court nightly in Seaside's Christmas Village, 4\u20136 PM, December 12 through December 23, with complimentary photos among more than two dozen lit trees and painted holiday murals. Free and open to all \u00b7 5-min walk or drive.",
+      "location": "Seaside",
+      "url": "https://seasidefl.com/christmas-seaside/",
+      "recurring": ""
+    },
+    {
+      "title": "New Year's Eve in Seaside",
+      "start": "2026-12-31T00:00:00",
+      "end": "2026-12-31T00:00:00",
+      "description": "Central Square's family celebration runs 4\u20139 PM with arts and crafts and face painting, live music from 5:30 PM, and fireworks at 9 PM \u00b7 5-min walk or drive",
+      "location": "Seaside",
+      "url": "https://seasidefl.com/news/holidays/",
+      "recurring": ""
+    },
+    {
+      "title": "Baytowne Wharf New Year's Eve Countdown",
+      "start": "2026-12-31T00:00:00",
+      "end": "2026-12-31T00:00:00",
+      "description": "The Village of Baytowne Wharf rings in 2027 with family-friendly live music from 6 PM, a fireworks show at 8 PM, a drone show over the lagoon, and a midnight fireworks finale \u00b7 35-min drive west",
+      "location": "Sandestin",
+      "url": "https://www.sandestin.com/things-to-do/events/baytowne-nye-countdown",
+      "recurring": ""
+    },
+    {
+      "title": "30A Songwriters Festival",
+      "start": "2027-01-15T00:00:00",
+      "end": "2027-01-18T00:00:00",
+      "description": "18th annual \u00b7 MLK weekend \u00b7 songwriters across 30A's intimate listening rooms in Seaside, Rosemary, Alys, WaterColor, Grayton and more, with headliners including St. Paul & The Broken Bones, Gillian Welch & David Rawlings, and S.G. Goodman \u00b7 benefits the Cultural Arts Alliance \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://www.30asongwritersfestival.com/",
+      "recurring": ""
+    },
+    {
+      "title": "Sounds of Seaside Concert Series",
+      "start": "2026-12-09T00:00:00",
+      "end": null,
+      "description": "Through Dec 30 \u00b7 Wed 4\u20136 PM \u00b7 Free Wednesday-evening concerts on the Seaside Amphitheater lawn, 4\u20136 PM, running through the holidays with Flow Tribe closing out the year Dec 30 \u00b7 free and open to all ages \u00b7 bring blankets and chairs, snacks and drinks welcome \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://seasidefl.com/events/",
+      "recurring": "Wed"
+    },
+    {
+      "title": "Seaside Farmers Market",
+      "start": "2026-12-12T00:00:00",
+      "end": null,
+      "description": "Year-Round \u00b7 Sat 9\u20131 \u00b7 Saturdays year-round, 9 AM\u20131 PM at the Seaside Amphitheater, with a second Tuesday market added each June and July \u00b7 local growers, artisan cheeses and breads, craft chefs, and live acoustic music \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://30a.com/locations/seaside-farmers-market/",
+      "recurring": "Sat"
+    },
+    {
+      "title": "30A Farmers' Market",
+      "start": "2026-12-13T00:00:00",
+      "end": null,
+      "description": "Year-Round \u00b7 Sun 9\u20131 \u00b7 About 30 vendors on Barrett Square every Sunday, 9 AM\u20131 PM \u2014 local produce and micro-greens, Gulf seafood off the boat, artisan breads and sweets, grass-fed beef, tupelo honey \u00b7 pet-friendly \u00b7 a great Sunday-morning outing \u00b7 15-min drive east",
+      "location": "Rosemary Beach",
+      "url": "https://www.visitsouthwalton.com/events/30a-farmers-market-rosemary-beach",
+      "recurring": "Sun"
+    }
+  ],
+  "new_bookings": [
+    {
+      "unit": "sun",
+      "start": "2027-03-09",
+      "end": "2027-03-11"
+    },
+    {
+      "unit": "full",
+      "start": "2027-03-09",
+      "end": "2027-03-11"
+    }
+  ],
+  "briefs": [
+    {
+      "id": "event-739958-2026-12-31-baytowne-wharf-new-year'",
+      "pillar": "local_events",
+      "event": {
+        "title": "Baytowne Wharf New Year's Eve Countdown",
+        "start": "2026-12-31T00:00:00",
+        "end": "2026-12-31T00:00:00",
+        "description": "The Village of Baytowne Wharf rings in 2027 with family-friendly live music from 6 PM, a fireworks show at 8 PM, a drone show over the lagoon, and a midnight fireworks finale \u00b7 35-min drive west",
+        "location": "Sandestin",
+        "url": "https://www.sandestin.com/things-to-do/events/baytowne-nye-countdown",
+        "recurring": ""
+      },
+      "event_summary": "Baytowne Wharf New Year's Eve Countdown, Thu Dec 31",
+      "unit": null,
+      "unit_label": null,
+      "open_dates": null,
+      "window": null,
+      "media_url": "https://sunandmoon30a.com/images/aerial-30a.jpg",
+      "alt_text": "Aerial view of the 30A shoreline with a coastal dune lake meeting the white sand.",
+      "photo_shows": "the coast and a coastal dune lake from the air",
+      "copy": {
+        "instagram": "Baytowne Wharf counts 2027 in on Thu Dec 31 \u2014 live music from 6, fireworks at 8, a drone show over the lagoon, then one more round at midnight.\n\nIt's a 35-minute drive west from our lane in Seagrove.\n\nEarly fireworks for the little ones, quiet porch light waiting when you get back.\n\nSave the date and keep an eye on the calendar \u2014 link in bio.",
+        "facebook": "The Village of Baytowne Wharf rings in 2027 on Thursday, December 31 with live music from 6 PM, fireworks at 8, a drone show over the lagoon and a midnight finale \u2014 about a 35-minute drive west from Crystal Court. Save the date, and watch the calendar for New Year's week at book.sunandmoon30a.com."
+      },
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #BeachHouse #GulfCoast #30A #30Aliving #BaytowneWharf #NewYearsEve #SeagroveBeach",
+      "copy_source": "claude"
+    }
+  ],
+  "posts": [
+    {
+      "platform": "meta_instagram",
+      "id": "event-739958-2026-12-31-baytowne-wharf-new-year'",
+      "pillar": "local_events",
+      "event": {
+        "title": "Baytowne Wharf New Year's Eve Countdown",
+        "start": "2026-12-31T00:00:00",
+        "end": "2026-12-31T00:00:00",
+        "description": "The Village of Baytowne Wharf rings in 2027 with family-friendly live music from 6 PM, a fireworks show at 8 PM, a drone show over the lagoon, and a midnight fireworks finale \u00b7 35-min drive west",
+        "location": "Sandestin",
+        "url": "https://www.sandestin.com/things-to-do/events/baytowne-nye-countdown",
+        "recurring": ""
+      },
+      "event_summary": "Baytowne Wharf New Year's Eve Countdown, Thu Dec 31",
+      "unit": null,
+      "unit_label": null,
+      "open_dates": null,
+      "window": null,
+      "media_url": "https://sunandmoon30a.com/images/aerial-30a.jpg",
+      "alt_text": "Aerial view of the 30A shoreline with a coastal dune lake meeting the white sand.",
+      "photo_shows": "the coast and a coastal dune lake from the air",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #BeachHouse #GulfCoast #30A #30Aliving #BaytowneWharf #NewYearsEve #SeagroveBeach",
+      "copy_source": "claude",
+      "copy": "Baytowne Wharf counts 2027 in on Thu Dec 31 \u2014 live music from 6, fireworks at 8, a drone show over the lagoon, then one more round at midnight.\n\nIt's a 35-minute drive west from our lane in Seagrove.\n\nEarly fireworks for the little ones, quiet porch light waiting when you get back.\n\nSave the date and keep an eye on the calendar \u2014 link in bio."
+    },
+    {
+      "platform": "meta_facebook",
+      "id": "event-739958-2026-12-31-baytowne-wharf-new-year'",
+      "pillar": "local_events",
+      "event": {
+        "title": "Baytowne Wharf New Year's Eve Countdown",
+        "start": "2026-12-31T00:00:00",
+        "end": "2026-12-31T00:00:00",
+        "description": "The Village of Baytowne Wharf rings in 2027 with family-friendly live music from 6 PM, a fireworks show at 8 PM, a drone show over the lagoon, and a midnight fireworks finale \u00b7 35-min drive west",
+        "location": "Sandestin",
+        "url": "https://www.sandestin.com/things-to-do/events/baytowne-nye-countdown",
+        "recurring": ""
+      },
+      "event_summary": "Baytowne Wharf New Year's Eve Countdown, Thu Dec 31",
+      "unit": null,
+      "unit_label": null,
+      "open_dates": null,
+      "window": null,
+      "media_url": "https://sunandmoon30a.com/images/aerial-30a.jpg",
+      "alt_text": "Aerial view of the 30A shoreline with a coastal dune lake meeting the white sand.",
+      "photo_shows": "the coast and a coastal dune lake from the air",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #BeachHouse #GulfCoast #30A #30Aliving #BaytowneWharf #NewYearsEve #SeagroveBeach",
+      "copy_source": "claude",
+      "copy": "The Village of Baytowne Wharf rings in 2027 on Thursday, December 31 with live music from 6 PM, fireworks at 8, a drone show over the lagoon and a midnight finale \u2014 about a 35-minute drive west from Crystal Court. Save the date, and watch the calendar for New Year's week at book.sunandmoon30a.com."
+    }
+  ],
+  "busy_map": {
+    "sun": [
+      [
+        "2027-02-20",
+        "2027-03-11"
+      ]
+    ],
+    "moon": [
+      [
+        "2027-01-01",
+        "2027-03-01"
+      ]
+    ],
+    "full": [
+      [
+        "2027-01-01",
+        "2027-03-11"
+      ]
+    ]
+  }
+}
