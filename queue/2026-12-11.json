@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T06:18:04.253932Z",
+  "pillar_of_day": "local_events",
+  "active_platforms": [
+    "meta_facebook",
+    "meta_instagram"
+  ],
+  "inactive_platforms": [
+    "google_business_profile",
+    "linkedin",
+    "nextdoor",
+    "pinterest",
+    "threads",
+    "tiktok",
+    "x_twitter",
+    "youtube"
+  ],
+  "open_windows": [
+    {
+      "unit": "sun",
+      "start": "2026-12-11",
+      "end": "2027-02-20",
+      "nights": 71,
+      "score": 113,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-11",
+      "end": "2027-01-01",
+      "nights": 21,
+      "score": 63,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "full",
+      "start": "2026-12-11",
+      "end": "2027-01-01",
+      "nights": 21,
+      "score": 63,
+      "kind": "window",
+      "event_title": ""
+    }
+  ],
+  "top_stays": [
+    {
+      "unit": "sun",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "nights": 3,
+      "score": 20,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "nights": 3,
+      "score": 20,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "full",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "nights": 3,
+      "score": 20,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-24",
+      "end": "2026-12-28",
+      "nights": 4,
+      "score": 20,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-24",
+      "end": "2026-12-28",
+      "nights": 4,
+      "score": 20,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "full",
+      "start": "2026-12-24",
+      "end": "2026-12-28",
+      "nights": 4,
+      "score": 20,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-30",
+      "end": "2027-01-02",
+      "nights": 3,
+      "score": 17,
+      "kind": "event_stay",
+      "event_title": "New Year's Eve in Seaside"
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-31",
+      "end": "2027-01-03",
+      "nights": 3,
+      "score": 16,
+      "kind": "long_weekend",
+      "event_title": ""
+    }
+  ],
+  "upcoming_events": [
+    {
+      "title": "Christmas Village & Santa Visits",
+      "start": "2026-12-12T00:00:00",
+      "end": "2026-12-23T00:00:00",
+      "description": "Santa holds court nightly in Seaside's Christmas Village, 4\u20136 PM, December 12 through December 23, with complimentary photos among more than two dozen lit trees and painted holiday murals. Free and open to all \u00b7 5-min walk or drive.",
+      "location": "Seaside",
+      "url": "https://seasidefl.com/christmas-seaside/",
+      "recurring": ""
+    },
+    {
+      "title": "Grayton Beach Wine Walk",
+      "start": "2026-12-17T00:00:00",
+      "end": "2026-12-17T00:00:00",
+      "description": "Monthly wine walk through Grayton Beach, 5\u20137 PM: stroll to six local merchants for wine and bites, then back to Shacks' deck for dessert, more wine, and live music \u00b7 $25 \u00b7 10-min drive west",
+      "location": "Shacks Art",
+      "url": "https://sowal.com/event/grayton-beach-wine-walk-9",
+      "recurring": ""
+    },
+    {
+      "title": "New Year's Eve in Seaside",
+      "start": "2026-12-31T00:00:00",
+      "end": "2026-12-31T00:00:00",
+      "description": "Central Square's family celebration runs 4\u20139 PM with arts and crafts and face painting, live music from 5:30 PM, and fireworks at 9 PM \u00b7 5-min walk or drive",
+      "location": "Seaside",
+      "url": "https://seasidefl.com/news/holidays/",
+      "recurring": ""
+    },
+    {
+      "title": "Baytowne Wharf New Year's Eve Countdown",
+      "start": "2026-12-31T00:00:00",
+      "end": "2026-12-31T00:00:00",
+      "description": "The Village of Baytowne Wharf rings in 2027 with family-friendly live music from 6 PM, a fireworks show at 8 PM, a drone show over the lagoon, and a midnight fireworks finale \u00b7 35-min drive west",
+      "location": "Sandestin",
+      "url": "https://www.sandestin.com/things-to-do/events/baytowne-nye-countdown",
+      "recurring": ""
+    },
+    {
+      "title": "30A Songwriters Festival",
+      "start": "2027-01-15T00:00:00",
+      "end": "2027-01-18T00:00:00",
+      "description": "18th annual \u00b7 MLK weekend \u00b7 songwriters across 30A's intimate listening rooms in Seaside, Rosemary, Alys, WaterColor, Grayton and more, with headliners including St. Paul & The Broken Bones, Gillian Welch & David Rawlings, and S.G. Goodman \u00b7 benefits the Cultural Arts Alliance \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://www.30asongwritersfestival.com/",
+      "recurring": ""
+    },
+    {
+      "title": "Seaside Farmers Market",
+      "start": "2026-12-12T00:00:00",
+      "end": null,
+      "description": "Year-Round \u00b7 Sat 9\u20131 \u00b7 Saturdays year-round, 9 AM\u20131 PM at the Seaside Amphitheater, with a second Tuesday market added each June and July \u00b7 local growers, artisan cheeses and breads, craft chefs, and live acoustic music \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://30a.com/locations/seaside-farmers-market/",
+      "recurring": "Sat"
+    },
+    {
+      "title": "30A Farmers' Market",
+      "start": "2026-12-13T00:00:00",
+      "end": null,
+      "description": "Year-Round \u00b7 Sun 9\u20131 \u00b7 About 30 vendors on Barrett Square every Sunday, 9 AM\u20131 PM \u2014 local produce and micro-greens, Gulf seafood off the boat, artisan breads and sweets, grass-fed beef, tupelo honey \u00b7 pet-friendly \u00b7 a great Sunday-morning outing \u00b7 15-min drive east",
+      "location": "Rosemary Beach",
+      "url": "https://www.visitsouthwalton.com/events/30a-farmers-market-rosemary-beach",
+      "recurring": "Sun"
+    },
+    {
+      "title": "Sounds of Seaside Concert Series",
+      "start": "2026-12-16T00:00:00",
+      "end": null,
+      "description": "Through Dec 30 \u00b7 Wed 4\u20136 PM \u00b7 Free Wednesday-evening concerts on the Seaside Amphitheater lawn, 4\u20136 PM, running through the holidays with Flow Tribe closing out the year Dec 30 \u00b7 free and open to all ages \u00b7 bring blankets and chairs, snacks and drinks welcome \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://seasidefl.com/events/",
+      "recurring": "Wed"
+    }
+  ],
+  "new_bookings": [
+    {
+      "unit": "sun",
+      "start": "2027-03-13",
+      "end": "2027-03-14"
+    },
+    {
+      "unit": "full",
+      "start": "2027-03-13",
+      "end": "2027-03-14"
+    }
+  ],
+  "briefs": [
+    {
+      "id": "event-739961-2026-12-31-new-year's-eve-in-seasid",
+      "pillar": "local_events",
+      "event": {
+        "title": "New Year's Eve in Seaside",
+        "start": "2026-12-31T00:00:00",
+        "end": "2026-12-31T00:00:00",
+        "description": "Central Square's family celebration runs 4\u20139 PM with arts and crafts and face painting, live music from 5:30 PM, and fireworks at 9 PM \u00b7 5-min walk or drive",
+        "location": "Seaside",
+        "url": "https://seasidefl.com/news/holidays/",
+        "recurring": ""
+      },
+      "event_summary": "New Year's Eve in Seaside, Thu Dec 31",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "open_dates": "Wed Dec 30 \u2013 Fri Jan 1 (3 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2026-12-30",
+        "end": "2027-01-02",
+        "nights": 3,
+        "score": 17,
+        "kind": "event_stay",
+        "event_title": "New Year's Eve in Seaside"
+      },
+      "media_url": "https://sunandmoon30a.com/images/aerial-30a.jpg",
+      "alt_text": "Aerial view of the 30A shoreline with a coastal dune lake meeting the white sand.",
+      "photo_shows": "the coast and a coastal dune lake from the air",
+      "copy": {
+        "instagram": "Golden Sun is open Wed Dec 30 \u2013 Fri Jan 1, three nights.\n\nSeaside's Central Square runs its family New Year's Eve from 4 to 9 PM \u2014 crafts and face painting, live music from 5:30, fireworks at 9. Five minutes up Scenic 30A.\n\nThen back down the quiet lane in Seagrove, fireplace going, last night of the year winding out slow.\n\nBook direct \u2014 link in bio.",
+        "facebook": "Golden Sun has Wed Dec 30 \u2013 Fri Jan 1 open, three nights, just as Seaside hosts its family New Year's Eve in Central Square \u2014 crafts and face painting from 4 PM, live music at 5:30, fireworks at 9, five minutes up the road. Come home afterward to a quiet lane in Seagrove and a fireplace for the last hours of the year: https://book.sunandmoon30a.com"
+      },
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #30Aliving #Seaside30A #Seagrove #EmeraldCoast #NewYearsEve #30AVacation",
+      "copy_source": "claude"
+    }
+  ],
+  "posts": [
+    {
+      "platform": "meta_instagram",
+      "id": "event-739961-2026-12-31-new-year's-eve-in-seasid",
+      "pillar": "local_events",
+      "event": {
+        "title": "New Year's Eve in Seaside",
+        "start": "2026-12-31T00:00:00",
+        "end": "2026-12-31T00:00:00",
+        "description": "Central Square's family celebration runs 4\u20139 PM with arts and crafts and face painting, live music from 5:30 PM, and fireworks at 9 PM \u00b7 5-min walk or drive",
+        "location": "Seaside",
+        "url": "https://seasidefl.com/news/holidays/",
+        "recurring": ""
+      },
+      "event_summary": "New Year's Eve in Seaside, Thu Dec 31",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "open_dates": "Wed Dec 30 \u2013 Fri Jan 1 (3 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2026-12-30",
+        "end": "2027-01-02",
+        "nights": 3,
+        "score": 17,
+        "kind": "event_stay",
+        "event_title": "New Year's Eve in Seaside"
+      },
+      "media_url": "https://sunandmoon30a.com/images/aerial-30a.jpg",
+      "alt_text": "Aerial view of the 30A shoreline with a coastal dune lake meeting the white sand.",
+      "photo_shows": "the coast and a coastal dune lake from the air",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #30Aliving #Seaside30A #Seagrove #EmeraldCoast #NewYearsEve #30AVacation",
+      "copy_source": "claude",
+      "copy": "Golden Sun is open Wed Dec 30 \u2013 Fri Jan 1, three nights.\n\nSeaside's Central Square runs its family New Year's Eve from 4 to 9 PM \u2014 crafts and face painting, live music from 5:30, fireworks at 9. Five minutes up Scenic 30A.\n\nThen back down the quiet lane in Seagrove, fireplace going, last night of the year winding out slow.\n\nBook direct \u2014 link in bio."
+    },
+    {
+      "platform": "meta_facebook",
+      "id": "event-739961-2026-12-31-new-year's-eve-in-seasid",
+      "pillar": "local_events",
+      "event": {
+        "title": "New Year's Eve in Seaside",
+        "start": "2026-12-31T00:00:00",
+        "end": "2026-12-31T00:00:00",
+        "description": "Central Square's family celebration runs 4\u20139 PM with arts and crafts and face painting, live music from 5:30 PM, and fireworks at 9 PM \u00b7 5-min walk or drive",
+        "location": "Seaside",
+        "url": "https://seasidefl.com/news/holidays/",
+        "recurring": ""
+      },
+      "event_summary": "New Year's Eve in Seaside, Thu Dec 31",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "open_dates": "Wed Dec 30 \u2013 Fri Jan 1 (3 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2026-12-30",
+        "end": "2027-01-02",
+        "nights": 3,
+        "score": 17,
+        "kind": "event_stay",
+        "event_title": "New Year's Eve in Seaside"
+      },
+      "media_url": "https://sunandmoon30a.com/images/aerial-30a.jpg",
+      "alt_text": "Aerial view of the 30A shoreline with a coastal dune lake meeting the white sand.",
+      "photo_shows": "the coast and a coastal dune lake from the air",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #30Aliving #Seaside30A #Seagrove #EmeraldCoast #NewYearsEve #30AVacation",
+      "copy_source": "claude",
+      "copy": "Golden Sun has Wed Dec 30 \u2013 Fri Jan 1 open, three nights, just as Seaside hosts its family New Year's Eve in Central Square \u2014 crafts and face painting from 4 PM, live music at 5:30, fireworks at 9, five minutes up the road. Come home afterward to a quiet lane in Seagrove and a fireplace for the last hours of the year: https://book.sunandmoon30a.com"
+    }
+  ],
+  "busy_map": {
+    "sun": [
+      [
+        "2027-02-20",
+        "2027-03-14"
+      ]
+    ],
+    "moon": [
+      [
+        "2027-01-01",
+        "2027-03-01"
+      ]
+    ],
+    "full": [
+      [
+        "2027-01-01",
+        "2027-03-14"
+      ]
+    ]
+  }
+}
