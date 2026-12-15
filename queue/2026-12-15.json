@@ -1,0 +1,443 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T10:26:44.813333Z",
+  "pillar_of_day": "behind_the_scenes",
+  "active_platforms": [
+    "meta_facebook",
+    "meta_instagram"
+  ],
+  "inactive_platforms": [
+    "google_business_profile",
+    "linkedin",
+    "nextdoor",
+    "pinterest",
+    "threads",
+    "tiktok",
+    "x_twitter",
+    "youtube"
+  ],
+  "open_windows": [
+    {
+      "unit": "sun",
+      "start": "2026-12-15",
+      "end": "2027-02-20",
+      "nights": 67,
+      "score": 107,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-15",
+      "end": "2027-01-01",
+      "nights": 17,
+      "score": 57,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "full",
+      "start": "2026-12-15",
+      "end": "2027-01-01",
+      "nights": 17,
+      "score": 57,
+      "kind": "window",
+      "event_title": ""
+    }
+  ],
+  "top_stays": [
+    {
+      "unit": "sun",
+      "start": "2026-12-24",
+      "end": "2026-12-28",
+      "nights": 4,
+      "score": 24,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-24",
+      "end": "2026-12-28",
+      "nights": 4,
+      "score": 24,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "full",
+      "start": "2026-12-24",
+      "end": "2026-12-28",
+      "nights": 4,
+      "score": 24,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "nights": 3,
+      "score": 22,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "nights": 3,
+      "score": 22,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "full",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "nights": 3,
+      "score": 22,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-25",
+      "end": "2026-12-29",
+      "nights": 4,
+      "score": 19,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-25",
+      "end": "2026-12-29",
+      "nights": 4,
+      "score": 19,
+      "kind": "long_weekend",
+      "event_title": ""
+    }
+  ],
+  "upcoming_events": [
+    {
+      "title": "Christmas Village & Santa Visits",
+      "start": "2026-12-12T00:00:00",
+      "end": "2026-12-23T00:00:00",
+      "description": "Santa holds court nightly in Seaside's Christmas Village, 4\u20136 PM, December 12 through December 23, with complimentary photos among more than two dozen lit trees and painted holiday murals. Free and open to all \u00b7 5-min walk or drive.",
+      "location": "Seaside",
+      "url": "https://seasidefl.com/christmas-seaside/",
+      "recurring": ""
+    },
+    {
+      "title": "Grayton Beach Wine Walk",
+      "start": "2026-12-17T00:00:00",
+      "end": "2026-12-17T00:00:00",
+      "description": "Monthly wine walk through Grayton Beach, 5\u20137 PM: stroll to six local merchants for wine and bites, then back to Shacks' deck for dessert, more wine, and live music \u00b7 $25 \u00b7 10-min drive west",
+      "location": "Shacks Art",
+      "url": "https://sowal.com/event/grayton-beach-wine-walk-9",
+      "recurring": ""
+    },
+    {
+      "title": "New Year's Eve in Seaside",
+      "start": "2026-12-31T00:00:00",
+      "end": "2026-12-31T00:00:00",
+      "description": "Central Square's family celebration runs 4\u20139 PM with arts and crafts and face painting, live music from 5:30 PM, and fireworks at 9 PM \u00b7 5-min walk or drive",
+      "location": "Seaside",
+      "url": "https://seasidefl.com/news/holidays/",
+      "recurring": ""
+    },
+    {
+      "title": "Baytowne Wharf New Year's Eve Countdown",
+      "start": "2026-12-31T00:00:00",
+      "end": "2026-12-31T00:00:00",
+      "description": "The Village of Baytowne Wharf rings in 2027 with family-friendly live music from 6 PM, a fireworks show at 8 PM, a drone show over the lagoon, and a midnight fireworks finale \u00b7 35-min drive west",
+      "location": "Sandestin",
+      "url": "https://www.sandestin.com/things-to-do/events/baytowne-nye-countdown",
+      "recurring": ""
+    },
+    {
+      "title": "30A Songwriters Festival",
+      "start": "2027-01-15T00:00:00",
+      "end": "2027-01-18T00:00:00",
+      "description": "18th annual \u00b7 MLK weekend \u00b7 songwriters across 30A's intimate listening rooms in Seaside, Rosemary, Alys, WaterColor, Grayton and more, with headliners including St. Paul & The Broken Bones, Gillian Welch & David Rawlings, and S.G. Goodman \u00b7 benefits the Cultural Arts Alliance \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://www.30asongwritersfestival.com/",
+      "recurring": ""
+    },
+    {
+      "title": "Sounds of Seaside Concert Series",
+      "start": "2026-12-16T00:00:00",
+      "end": null,
+      "description": "Through Dec 30 \u00b7 Wed 4\u20136 PM \u00b7 Free Wednesday-evening concerts on the Seaside Amphitheater lawn, 4\u20136 PM, running through the holidays with Flow Tribe closing out the year Dec 30 \u00b7 free and open to all ages \u00b7 bring blankets and chairs, snacks and drinks welcome \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://seasidefl.com/events/",
+      "recurring": "Wed"
+    },
+    {
+      "title": "Seaside Farmers Market",
+      "start": "2026-12-19T00:00:00",
+      "end": null,
+      "description": "Year-Round \u00b7 Sat 9\u20131 \u00b7 Saturdays year-round, 9 AM\u20131 PM at the Seaside Amphitheater, with a second Tuesday market added each June and July \u00b7 local growers, artisan cheeses and breads, craft chefs, and live acoustic music \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://30a.com/locations/seaside-farmers-market/",
+      "recurring": "Sat"
+    },
+    {
+      "title": "30A Farmers' Market",
+      "start": "2026-12-20T00:00:00",
+      "end": null,
+      "description": "Year-Round \u00b7 Sun 9\u20131 \u00b7 About 30 vendors on Barrett Square every Sunday, 9 AM\u20131 PM \u2014 local produce and micro-greens, Gulf seafood off the boat, artisan breads and sweets, grass-fed beef, tupelo honey \u00b7 pet-friendly \u00b7 a great Sunday-morning outing \u00b7 15-min drive east",
+      "location": "Rosemary Beach",
+      "url": "https://www.visitsouthwalton.com/events/30a-farmers-market-rosemary-beach",
+      "recurring": "Sun"
+    }
+  ],
+  "new_bookings": [],
+  "briefs": [
+    {
+      "id": "avail-full-2026-12-17",
+      "pillar": "availability_spotlight",
+      "unit": "full",
+      "unit_label": "The whole property",
+      "unit_angle": "both cottages together \u2014 six bedrooms, one address, room for sixteen",
+      "open_dates": "Thu Dec 17 \u2013 Sun 20 (4 nights)",
+      "window": {
+        "unit": "full",
+        "start": "2026-12-17",
+        "end": "2026-12-21",
+        "nights": 4,
+        "score": 14,
+        "kind": "long_weekend",
+        "event_title": ""
+      },
+      "event": null,
+      "event_summary": null,
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/images/both-cottages.jpg",
+      "alt_text": "Golden Sun and Blue Moon side by side on Crystal Court, seen from the street under palms.",
+      "photo_shows": "both cottages from the street",
+      "copy": {
+        "instagram": "Thu Dec 17 \u2013 Sun 20 open across both cottages.\n\nSix bedrooms, four baths, sixteen people, one address on Crystal Court \u2014 nobody driving across town to say goodnight.\n\nFireplaces lit in both living rooms, four nights to let December slow down.\n\nBook direct, link in bio.",
+        "facebook": "Golden Sun and Blue Moon are both open Thu Dec 17 \u2013 Sun 20 (4 nights) \u2014 six bedrooms, four baths, room for sixteen, side by side on the same quiet lane in Seagrove. Live availability and real prices at https://book.sunandmoon30a.com"
+      },
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #FloridaPanhandle #WeekendGetaway #VacationRental #BeachHouse #Seagrove #FamilyReunion",
+      "copy_source": "claude"
+    },
+    {
+      "id": "evergreen-behind_the_scenes-739965",
+      "pillar": "behind_the_scenes",
+      "prompt": "Show the ritual: how the cottages get ready for guests \u2014 one detail, one photo, one sentence of why it matters.",
+      "media_url": "https://sunandmoon30a.com/images/sunset-seagrove.jpg",
+      "alt_text": "An adult and child silhouetted on the beach at sunset, the sun low over the Gulf.",
+      "photo_shows": "the beach at sunset",
+      "copy": {
+        "instagram": "Show the ritual: how the cottages get ready for guests \u2014 one detail, one photo, one sentence of why it matters.",
+        "facebook": "Show the ritual: how the cottages get ready for guests \u2014 one detail, one photo, one sentence of why it matters."
+      },
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #FloridaPanhandle #WeekendGetaway #VacationRental #BeachHouse",
+      "needs_human_media": true
+    },
+    {
+      "id": "event-739965-2026-12-17-grayton-beach-wine-walk",
+      "pillar": "local_events",
+      "event": {
+        "title": "Grayton Beach Wine Walk",
+        "start": "2026-12-17T00:00:00",
+        "end": "2026-12-17T00:00:00",
+        "description": "Monthly wine walk through Grayton Beach, 5\u20137 PM: stroll to six local merchants for wine and bites, then back to Shacks' deck for dessert, more wine, and live music \u00b7 $25 \u00b7 10-min drive west",
+        "location": "Shacks Art",
+        "url": "https://sowal.com/event/grayton-beach-wine-walk-9",
+        "recurring": ""
+      },
+      "event_summary": "Grayton Beach Wine Walk, Thu Dec 17",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "open_dates": "Wed Dec 16 \u2013 Fri 18 (3 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2026-12-16",
+        "end": "2026-12-19",
+        "nights": 3,
+        "score": 13,
+        "kind": "event_stay",
+        "event_title": "Grayton Beach Wine Walk"
+      },
+      "media_url": "https://sunandmoon30a.com/images/aerial-30a.jpg",
+      "alt_text": "Aerial view of the 30A shoreline with a coastal dune lake meeting the white sand.",
+      "photo_shows": "the coast and a coastal dune lake from the air",
+      "copy": {
+        "instagram": "The Grayton Beach Wine Walk is Thu Dec 17, 5\u20137 PM \u2014 six local merchants, then dessert and live music back on the Shacks' deck. $25, about a 10-minute drive west.\n\nGolden Sun is open Wed Dec 16 \u2013 Fri 18, three nights.\n\nCoffee on the covered patio in the morning, wine in Grayton by evening.\n\nBook direct, link in bio.",
+        "facebook": "The Grayton Beach Wine Walk runs Thu Dec 17 from 5\u20137 PM \u2014 six merchants, wine and bites, then dessert and live music at Shacks' deck ($25, a 10-minute drive west) \u2014 and Golden Sun is open Wed Dec 16 \u2013 Fri 18 for three nights. Book direct at https://book.sunandmoon30a.com"
+      },
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #FloridaPanhandle #WeekendGetaway #VacationRental #BeachHouse #GraytonBeach #30AEvents",
+      "copy_source": "claude"
+    }
+  ],
+  "posts": [
+    {
+      "platform": "meta_instagram",
+      "id": "avail-full-2026-12-17",
+      "pillar": "availability_spotlight",
+      "unit": "full",
+      "unit_label": "The whole property",
+      "unit_angle": "both cottages together \u2014 six bedrooms, one address, room for sixteen",
+      "open_dates": "Thu Dec 17 \u2013 Sun 20 (4 nights)",
+      "window": {
+        "unit": "full",
+        "start": "2026-12-17",
+        "end": "2026-12-21",
+        "nights": 4,
+        "score": 14,
+        "kind": "long_weekend",
+        "event_title": ""
+      },
+      "event": null,
+      "event_summary": null,
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/images/both-cottages.jpg",
+      "alt_text": "Golden Sun and Blue Moon side by side on Crystal Court, seen from the street under palms.",
+      "photo_shows": "both cottages from the street",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #FloridaPanhandle #WeekendGetaway #VacationRental #BeachHouse #Seagrove #FamilyReunion",
+      "copy_source": "claude",
+      "copy": "Thu Dec 17 \u2013 Sun 20 open across both cottages.\n\nSix bedrooms, four baths, sixteen people, one address on Crystal Court \u2014 nobody driving across town to say goodnight.\n\nFireplaces lit in both living rooms, four nights to let December slow down.\n\nBook direct, link in bio."
+    },
+    {
+      "platform": "meta_instagram",
+      "id": "evergreen-behind_the_scenes-739965",
+      "pillar": "behind_the_scenes",
+      "prompt": "Show the ritual: how the cottages get ready for guests \u2014 one detail, one photo, one sentence of why it matters.",
+      "media_url": "https://sunandmoon30a.com/images/sunset-seagrove.jpg",
+      "alt_text": "An adult and child silhouetted on the beach at sunset, the sun low over the Gulf.",
+      "photo_shows": "the beach at sunset",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #FloridaPanhandle #WeekendGetaway #VacationRental #BeachHouse",
+      "needs_human_media": true,
+      "copy": "Show the ritual: how the cottages get ready for guests \u2014 one detail, one photo, one sentence of why it matters."
+    },
+    {
+      "platform": "meta_instagram",
+      "id": "event-739965-2026-12-17-grayton-beach-wine-walk",
+      "pillar": "local_events",
+      "event": {
+        "title": "Grayton Beach Wine Walk",
+        "start": "2026-12-17T00:00:00",
+        "end": "2026-12-17T00:00:00",
+        "description": "Monthly wine walk through Grayton Beach, 5\u20137 PM: stroll to six local merchants for wine and bites, then back to Shacks' deck for dessert, more wine, and live music \u00b7 $25 \u00b7 10-min drive west",
+        "location": "Shacks Art",
+        "url": "https://sowal.com/event/grayton-beach-wine-walk-9",
+        "recurring": ""
+      },
+      "event_summary": "Grayton Beach Wine Walk, Thu Dec 17",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "open_dates": "Wed Dec 16 \u2013 Fri 18 (3 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2026-12-16",
+        "end": "2026-12-19",
+        "nights": 3,
+        "score": 13,
+        "kind": "event_stay",
+        "event_title": "Grayton Beach Wine Walk"
+      },
+      "media_url": "https://sunandmoon30a.com/images/aerial-30a.jpg",
+      "alt_text": "Aerial view of the 30A shoreline with a coastal dune lake meeting the white sand.",
+      "photo_shows": "the coast and a coastal dune lake from the air",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #FloridaPanhandle #WeekendGetaway #VacationRental #BeachHouse #GraytonBeach #30AEvents",
+      "copy_source": "claude",
+      "copy": "The Grayton Beach Wine Walk is Thu Dec 17, 5\u20137 PM \u2014 six local merchants, then dessert and live music back on the Shacks' deck. $25, about a 10-minute drive west.\n\nGolden Sun is open Wed Dec 16 \u2013 Fri 18, three nights.\n\nCoffee on the covered patio in the morning, wine in Grayton by evening.\n\nBook direct, link in bio."
+    },
+    {
+      "platform": "meta_facebook",
+      "id": "avail-full-2026-12-17",
+      "pillar": "availability_spotlight",
+      "unit": "full",
+      "unit_label": "The whole property",
+      "unit_angle": "both cottages together \u2014 six bedrooms, one address, room for sixteen",
+      "open_dates": "Thu Dec 17 \u2013 Sun 20 (4 nights)",
+      "window": {
+        "unit": "full",
+        "start": "2026-12-17",
+        "end": "2026-12-21",
+        "nights": 4,
+        "score": 14,
+        "kind": "long_weekend",
+        "event_title": ""
+      },
+      "event": null,
+      "event_summary": null,
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/images/both-cottages.jpg",
+      "alt_text": "Golden Sun and Blue Moon side by side on Crystal Court, seen from the street under palms.",
+      "photo_shows": "both cottages from the street",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #FloridaPanhandle #WeekendGetaway #VacationRental #BeachHouse #Seagrove #FamilyReunion",
+      "copy_source": "claude",
+      "copy": "Golden Sun and Blue Moon are both open Thu Dec 17 \u2013 Sun 20 (4 nights) \u2014 six bedrooms, four baths, room for sixteen, side by side on the same quiet lane in Seagrove. Live availability and real prices at https://book.sunandmoon30a.com"
+    },
+    {
+      "platform": "meta_facebook",
+      "id": "evergreen-behind_the_scenes-739965",
+      "pillar": "behind_the_scenes",
+      "prompt": "Show the ritual: how the cottages get ready for guests \u2014 one detail, one photo, one sentence of why it matters.",
+      "media_url": "https://sunandmoon30a.com/images/sunset-seagrove.jpg",
+      "alt_text": "An adult and child silhouetted on the beach at sunset, the sun low over the Gulf.",
+      "photo_shows": "the beach at sunset",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #FloridaPanhandle #WeekendGetaway #VacationRental #BeachHouse",
+      "needs_human_media": true,
+      "copy": "Show the ritual: how the cottages get ready for guests \u2014 one detail, one photo, one sentence of why it matters."
+    },
+    {
+      "platform": "meta_facebook",
+      "id": "event-739965-2026-12-17-grayton-beach-wine-walk",
+      "pillar": "local_events",
+      "event": {
+        "title": "Grayton Beach Wine Walk",
+        "start": "2026-12-17T00:00:00",
+        "end": "2026-12-17T00:00:00",
+        "description": "Monthly wine walk through Grayton Beach, 5\u20137 PM: stroll to six local merchants for wine and bites, then back to Shacks' deck for dessert, more wine, and live music \u00b7 $25 \u00b7 10-min drive west",
+        "location": "Shacks Art",
+        "url": "https://sowal.com/event/grayton-beach-wine-walk-9",
+        "recurring": ""
+      },
+      "event_summary": "Grayton Beach Wine Walk, Thu Dec 17",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "open_dates": "Wed Dec 16 \u2013 Fri 18 (3 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2026-12-16",
+        "end": "2026-12-19",
+        "nights": 3,
+        "score": 13,
+        "kind": "event_stay",
+        "event_title": "Grayton Beach Wine Walk"
+      },
+      "media_url": "https://sunandmoon30a.com/images/aerial-30a.jpg",
+      "alt_text": "Aerial view of the 30A shoreline with a coastal dune lake meeting the white sand.",
+      "photo_shows": "the coast and a coastal dune lake from the air",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #FloridaPanhandle #WeekendGetaway #VacationRental #BeachHouse #GraytonBeach #30AEvents",
+      "copy_source": "claude",
+      "copy": "The Grayton Beach Wine Walk runs Thu Dec 17 from 5\u20137 PM \u2014 six merchants, wine and bites, then dessert and live music at Shacks' deck ($25, a 10-minute drive west) \u2014 and Golden Sun is open Wed Dec 16 \u2013 Fri 18 for three nights. Book direct at https://book.sunandmoon30a.com"
+    }
+  ],
+  "busy_map": {
+    "sun": [
+      [
+        "2027-02-20",
+        "2027-03-15"
+      ]
+    ],
+    "moon": [
+      [
+        "2027-01-01",
+        "2027-03-01"
+      ]
+    ],
+    "full": [
+      [
+        "2027-01-01",
+        "2027-03-15"
+      ]
+    ]
+  }
+}
