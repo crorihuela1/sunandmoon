@@ -1,0 +1,420 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T19:24:40.500851Z",
+  "pillar_of_day": "availability_spotlight",
+  "active_platforms": [
+    "meta_facebook",
+    "meta_instagram"
+  ],
+  "inactive_platforms": [
+    "google_business_profile",
+    "linkedin",
+    "nextdoor",
+    "pinterest",
+    "threads",
+    "tiktok",
+    "x_twitter",
+    "youtube"
+  ],
+  "open_windows": [
+    {
+      "unit": "sun",
+      "start": "2026-12-23",
+      "end": "2027-02-20",
+      "nights": 59,
+      "score": 101,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-23",
+      "end": "2027-01-01",
+      "nights": 9,
+      "score": 39,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "full",
+      "start": "2026-12-23",
+      "end": "2027-01-01",
+      "nights": 9,
+      "score": 39,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2027-03-01",
+      "end": "2027-03-08",
+      "nights": 7,
+      "score": 6,
+      "kind": "window",
+      "event_title": ""
+    }
+  ],
+  "top_stays": [
+    {
+      "unit": "sun",
+      "start": "2026-12-31",
+      "end": "2027-01-03",
+      "nights": 3,
+      "score": 26,
+      "kind": "event_stay",
+      "event_title": "First Day Hike"
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-24",
+      "end": "2026-12-28",
+      "nights": 4,
+      "score": 24,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-31",
+      "end": "2027-01-04",
+      "nights": 4,
+      "score": 24,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-24",
+      "end": "2026-12-28",
+      "nights": 4,
+      "score": 24,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "full",
+      "start": "2026-12-24",
+      "end": "2026-12-28",
+      "nights": 4,
+      "score": 24,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-30",
+      "end": "2027-01-02",
+      "nights": 3,
+      "score": 23,
+      "kind": "event_stay",
+      "event_title": "New Year's Eve in Seaside"
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "nights": 3,
+      "score": 22,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-24",
+      "end": "2026-12-27",
+      "nights": 3,
+      "score": 22,
+      "kind": "long_weekend",
+      "event_title": ""
+    }
+  ],
+  "upcoming_events": [
+    {
+      "title": "New Year's Eve in Seaside",
+      "start": "2026-12-31T00:00:00",
+      "end": "2026-12-31T00:00:00",
+      "description": "Central Square fills for the town's family celebration, arts and crafts and face painting from 4 PM, live music building through the evening, and fireworks over the Gulf at 9 PM. Free and open to all \u00b7 5-min walk or drive.",
+      "location": "Seaside",
+      "url": "https://seasidefl.com/event/seaside-new-years-eve-celebration",
+      "recurring": ""
+    },
+    {
+      "title": "Baytowne Wharf New Year's Eve Countdown",
+      "start": "2026-12-31T00:00:00",
+      "end": "2026-12-31T00:00:00",
+      "description": "The Village of Baytowne Wharf rings in 2027 with live music from The Party Feels starting at 6 PM, a family fireworks show at 8 PM, and a midnight fireworks finale over the lagoon \u00b7 35-min drive west",
+      "location": "Sandestin",
+      "url": "https://www.sandestin.com/things-to-do/events/baytowne-nye-countdown",
+      "recurring": ""
+    },
+    {
+      "title": "First Day Hike",
+      "start": "2027-01-01T00:00:00",
+      "end": "2027-01-01T00:00:00",
+      "description": "Ring in the new year with a ranger-led walk along the mile-long Dune Lake Trail through one of Florida's rare coastal dune lake ecosystems, 9\u201311 AM \u00b7 regular park entry fee, about $5 per vehicle \u00b7 15-min drive west",
+      "location": "Grayton Beach State Park",
+      "url": "https://www.floridastateparks.org/events/grayton-beach-first-day-hike-2027",
+      "recurring": ""
+    },
+    {
+      "title": "30A Songwriters Festival",
+      "start": "2027-01-15T00:00:00",
+      "end": "2027-01-18T00:00:00",
+      "description": "18th annual \u00b7 MLK weekend \u00b7 songwriters across 30A's intimate listening rooms in Seaside, Rosemary, Alys, WaterColor, Grayton and more, with headliners including St. Paul & The Broken Bones, Gillian Welch & David Rawlings, and S.G. Goodman \u00b7 benefits the Cultural Arts Alliance \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://www.30asongwritersfestival.com/",
+      "recurring": ""
+    },
+    {
+      "title": "Seaside School Half Marathon & 5K",
+      "start": "2027-02-11T00:00:00",
+      "end": "2027-02-14T00:00:00",
+      "description": "Race weekend through the heart of Seaside, with packet pickup and an expo starting Feb 11 and race day Sunday the 14th \u2014 half marathon at 7 AM, 5K at 7:30 AM \u00b7 benefits Seaside School \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://runsignup.com/Race/FL/Seaside/SeasideSchoolHalfMarathonand5K",
+      "recurring": ""
+    },
+    {
+      "title": "Sounds of Seaside Concert Series",
+      "start": "2026-12-23T00:00:00",
+      "end": null,
+      "description": "Through Dec 30 \u00b7 Wed 4\u20136 PM \u00b7 Free Wednesday-evening concerts on the Seaside Amphitheater lawn, 4\u20136 PM, running through the holidays with Flow Tribe closing out the year Dec 30 \u00b7 free and open to all ages \u00b7 bring blankets and chairs, snacks and drinks welcome \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://seasidefl.com/events/",
+      "recurring": "Wed"
+    },
+    {
+      "title": "Seaside Farmers Market",
+      "start": "2026-12-26T00:00:00",
+      "end": null,
+      "description": "Year-Round \u00b7 Sat 9\u20131 \u00b7 Saturdays year-round, 9 AM\u20131 PM at the Seaside Amphitheater, with a second Tuesday market added each June and July \u00b7 local growers, artisan cheeses and breads, craft chefs, and live acoustic music \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://30a.com/locations/seaside-farmers-market/",
+      "recurring": "Sat"
+    },
+    {
+      "title": "30A Farmers' Market",
+      "start": "2026-12-27T00:00:00",
+      "end": null,
+      "description": "Year-Round \u00b7 Sun 9\u20131 \u00b7 About 30 vendors on Barrett Square every Sunday, 9 AM\u20131 PM \u2014 local produce and micro-greens, Gulf seafood off the boat, artisan breads and sweets, grass-fed beef, tupelo honey \u00b7 pet-friendly \u00b7 a great Sunday-morning outing \u00b7 15-min drive east",
+      "location": "Rosemary Beach",
+      "url": "https://www.visitsouthwalton.com/events/30a-farmers-market-rosemary-beach",
+      "recurring": "Sun"
+    }
+  ],
+  "new_bookings": [],
+  "briefs": [
+    {
+      "id": "avail-full-2026-12-24",
+      "pillar": "availability_spotlight",
+      "unit": "full",
+      "unit_label": "The whole property",
+      "unit_angle": "both cottages together \u2014 six bedrooms, one address, room for sixteen",
+      "open_dates": "Thu Dec 24 \u2013 Sun 27 (4 nights)",
+      "window": {
+        "unit": "full",
+        "start": "2026-12-24",
+        "end": "2026-12-28",
+        "nights": 4,
+        "score": 24,
+        "kind": "long_weekend",
+        "event_title": ""
+      },
+      "event": null,
+      "event_summary": null,
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/images/sunset-seagrove.jpg",
+      "alt_text": "An adult and child silhouetted on the beach at sunset, the sun low over the Gulf.",
+      "photo_shows": "the beach at sunset",
+      "copy": {
+        "instagram": "Thu Dec 24 \u2013 Sun Dec 27, four nights, both cottages open.\n\nSix bedrooms, four baths, sixteen people, one address on Crystal Court.\n\nPelayo, the public Walton County beach access, is a 3-minute walk straight across Scenic 30A \u2014 so the sunset walk over is everyone's, every evening.\n\nBook direct, link in bio.",
+        "facebook": "Christmas Eve through Sunday \u2014 Thu Dec 24 to Sun Dec 27, four nights \u2014 Golden Sun and Blue Moon are open together: six bedrooms, four baths, room for sixteen on one quiet lane in Seagrove, with the public Pelayo beach access a 3-minute walk across Scenic 30A. Live dates and real prices at https://book.sunandmoon30a.com"
+      },
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #Seagrove #EmeraldCoast #FloridaPanhandle #WeekendGetaway",
+      "copy_source": "claude"
+    },
+    {
+      "id": "avail-sun-2027-01-14",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Thu Jan 14 \u2013 Mon 18 (5 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2027-01-14",
+        "end": "2027-01-19",
+        "nights": 5,
+        "score": 10,
+        "kind": "event_stay",
+        "event_title": "30A Songwriters Festival"
+      },
+      "event": {
+        "title": "30A Songwriters Festival",
+        "start": "2027-01-15T00:00:00",
+        "end": "2027-01-18T00:00:00",
+        "description": "18th annual \u00b7 MLK weekend \u00b7 songwriters across 30A's intimate listening rooms in Seaside, Rosemary, Alys, WaterColor, Grayton and more, with headliners including St. Paul & The Broken Bones, Gillian Welch & David Rawlings, and S.G. Goodman \u00b7 benefits the Cultural Arts Alliance \u00b7 5-min walk or drive",
+        "location": "",
+        "url": "https://www.30asongwritersfestival.com/",
+        "recurring": ""
+      },
+      "event_summary": "30A Songwriters Festival, Jan 15\u201318",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/056.jpg",
+      "alt_text": "A stainless gas grill on Golden Sun's back patio against a weathered wood fence.",
+      "photo_shows": "the gas grill on the back patio",
+      "copy": {
+        "instagram": "Golden Sun is open Thu Jan 14 \u2013 Mon Jan 18, five nights.\n\nThat's the 30A Songwriters Festival, Jan 15\u201318 \u2014 listening rooms in Seaside, WaterColor, Grayton and beyond, five minutes by walk or car.\n\nCome home after, fire the grill on the covered back patio, let the evening go long.\n\nBook direct, link in bio.",
+        "facebook": "Golden Sun has Thu Jan 14 \u2013 Mon Jan 18 open, five nights over the 30A Songwriters Festival (Jan 15\u201318, with listening rooms five minutes away by walk or drive) \u2014 three bedrooms, sleeps 8, and a covered back patio with a gas grill for the slow part of the night. Real prices and instant confirmation at https://book.sunandmoon30a.com"
+      },
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #EmeraldCoast #FloridaPanhandle #WeekendGetaway #VacationRental",
+      "copy_source": "claude"
+    }
+  ],
+  "posts": [
+    {
+      "platform": "meta_instagram",
+      "id": "avail-full-2026-12-24",
+      "pillar": "availability_spotlight",
+      "unit": "full",
+      "unit_label": "The whole property",
+      "unit_angle": "both cottages together \u2014 six bedrooms, one address, room for sixteen",
+      "open_dates": "Thu Dec 24 \u2013 Sun 27 (4 nights)",
+      "window": {
+        "unit": "full",
+        "start": "2026-12-24",
+        "end": "2026-12-28",
+        "nights": 4,
+        "score": 24,
+        "kind": "long_weekend",
+        "event_title": ""
+      },
+      "event": null,
+      "event_summary": null,
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/images/sunset-seagrove.jpg",
+      "alt_text": "An adult and child silhouetted on the beach at sunset, the sun low over the Gulf.",
+      "photo_shows": "the beach at sunset",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #Seagrove #EmeraldCoast #FloridaPanhandle #WeekendGetaway",
+      "copy_source": "claude",
+      "copy": "Thu Dec 24 \u2013 Sun Dec 27, four nights, both cottages open.\n\nSix bedrooms, four baths, sixteen people, one address on Crystal Court.\n\nPelayo, the public Walton County beach access, is a 3-minute walk straight across Scenic 30A \u2014 so the sunset walk over is everyone's, every evening.\n\nBook direct, link in bio."
+    },
+    {
+      "platform": "meta_instagram",
+      "id": "avail-sun-2027-01-14",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Thu Jan 14 \u2013 Mon 18 (5 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2027-01-14",
+        "end": "2027-01-19",
+        "nights": 5,
+        "score": 10,
+        "kind": "event_stay",
+        "event_title": "30A Songwriters Festival"
+      },
+      "event": {
+        "title": "30A Songwriters Festival",
+        "start": "2027-01-15T00:00:00",
+        "end": "2027-01-18T00:00:00",
+        "description": "18th annual \u00b7 MLK weekend \u00b7 songwriters across 30A's intimate listening rooms in Seaside, Rosemary, Alys, WaterColor, Grayton and more, with headliners including St. Paul & The Broken Bones, Gillian Welch & David Rawlings, and S.G. Goodman \u00b7 benefits the Cultural Arts Alliance \u00b7 5-min walk or drive",
+        "location": "",
+        "url": "https://www.30asongwritersfestival.com/",
+        "recurring": ""
+      },
+      "event_summary": "30A Songwriters Festival, Jan 15\u201318",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/056.jpg",
+      "alt_text": "A stainless gas grill on Golden Sun's back patio against a weathered wood fence.",
+      "photo_shows": "the gas grill on the back patio",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #EmeraldCoast #FloridaPanhandle #WeekendGetaway #VacationRental",
+      "copy_source": "claude",
+      "copy": "Golden Sun is open Thu Jan 14 \u2013 Mon Jan 18, five nights.\n\nThat's the 30A Songwriters Festival, Jan 15\u201318 \u2014 listening rooms in Seaside, WaterColor, Grayton and beyond, five minutes by walk or car.\n\nCome home after, fire the grill on the covered back patio, let the evening go long.\n\nBook direct, link in bio."
+    },
+    {
+      "platform": "meta_facebook",
+      "id": "avail-full-2026-12-24",
+      "pillar": "availability_spotlight",
+      "unit": "full",
+      "unit_label": "The whole property",
+      "unit_angle": "both cottages together \u2014 six bedrooms, one address, room for sixteen",
+      "open_dates": "Thu Dec 24 \u2013 Sun 27 (4 nights)",
+      "window": {
+        "unit": "full",
+        "start": "2026-12-24",
+        "end": "2026-12-28",
+        "nights": 4,
+        "score": 24,
+        "kind": "long_weekend",
+        "event_title": ""
+      },
+      "event": null,
+      "event_summary": null,
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/images/sunset-seagrove.jpg",
+      "alt_text": "An adult and child silhouetted on the beach at sunset, the sun low over the Gulf.",
+      "photo_shows": "the beach at sunset",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #Seagrove #EmeraldCoast #FloridaPanhandle #WeekendGetaway",
+      "copy_source": "claude",
+      "copy": "Christmas Eve through Sunday \u2014 Thu Dec 24 to Sun Dec 27, four nights \u2014 Golden Sun and Blue Moon are open together: six bedrooms, four baths, room for sixteen on one quiet lane in Seagrove, with the public Pelayo beach access a 3-minute walk across Scenic 30A. Live dates and real prices at https://book.sunandmoon30a.com"
+    },
+    {
+      "platform": "meta_facebook",
+      "id": "avail-sun-2027-01-14",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Thu Jan 14 \u2013 Mon 18 (5 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2027-01-14",
+        "end": "2027-01-19",
+        "nights": 5,
+        "score": 10,
+        "kind": "event_stay",
+        "event_title": "30A Songwriters Festival"
+      },
+      "event": {
+        "title": "30A Songwriters Festival",
+        "start": "2027-01-15T00:00:00",
+        "end": "2027-01-18T00:00:00",
+        "description": "18th annual \u00b7 MLK weekend \u00b7 songwriters across 30A's intimate listening rooms in Seaside, Rosemary, Alys, WaterColor, Grayton and more, with headliners including St. Paul & The Broken Bones, Gillian Welch & David Rawlings, and S.G. Goodman \u00b7 benefits the Cultural Arts Alliance \u00b7 5-min walk or drive",
+        "location": "",
+        "url": "https://www.30asongwritersfestival.com/",
+        "recurring": ""
+      },
+      "event_summary": "30A Songwriters Festival, Jan 15\u201318",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/056.jpg",
+      "alt_text": "A stainless gas grill on Golden Sun's back patio against a weathered wood fence.",
+      "photo_shows": "the gas grill on the back patio",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #EmeraldCoast #FloridaPanhandle #WeekendGetaway #VacationRental",
+      "copy_source": "claude",
+      "copy": "Golden Sun has Thu Jan 14 \u2013 Mon Jan 18 open, five nights over the 30A Songwriters Festival (Jan 15\u201318, with listening rooms five minutes away by walk or drive) \u2014 three bedrooms, sleeps 8, and a covered back patio with a gas grill for the slow part of the night. Real prices and instant confirmation at https://book.sunandmoon30a.com"
+    }
+  ],
+  "busy_map": {
+    "sun": [
+      [
+        "2027-02-20",
+        "2027-03-15"
+      ]
+    ],
+    "moon": [
+      [
+        "2027-01-01",
+        "2027-03-01"
+      ]
+    ],
+    "full": [
+      [
+        "2027-01-01",
+        "2027-03-15"
+      ]
+    ]
+  }
+}
