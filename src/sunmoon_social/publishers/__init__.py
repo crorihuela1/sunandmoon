@@ -27,6 +27,22 @@ PUBLISHERS: dict[str, type[Publisher]] = {
 }
 
 
+# Owner-authorized temporary promotion hold (2026-12-24). Remove only after
+# Golden Sun's heat and installation timing have been confirmed. This is a
+# publishing guard, not a calendar block: Blue Moon, general content, booking
+# alerts, and the actual booking calendar continue unchanged. Compound stays
+# include Golden Sun, so their specific availability must also be held.
+HELD_AVAILABILITY_UNITS = frozenset({"sun", "full", "whole_property"})
+
+
+def _held_availability(post: dict) -> bool:
+    window = post.get("window") or {}
+    return bool(window or post.get("open_dates") or post.get("pillar") == "availability_spotlight") and (
+        post.get("unit") in HELD_AVAILABILITY_UNITS or
+        window.get("unit") in HELD_AVAILABILITY_UNITS
+    )
+
+
 def publish_queue(queue: dict, live: bool = False) -> list[dict]:
     """Send queued posts to their platforms. Returns a per-post result log."""
     live = live and os.environ.get("SOCIAL_LIVE", "").lower() == "true"
@@ -35,6 +51,10 @@ def publish_queue(queue: dict, live: bool = False) -> list[dict]:
     results = []
     for post in queue.get("posts", []):
         platform = post["platform"]
+        if _held_availability(post):
+            results.append({"platform": platform, "status": "held",
+                            "reason": "Golden Sun date-specific availability hold (HVAC)"})
+            continue
         cfg = active.get(platform)
         if cfg is None:
             results.append({"platform": platform, "status": "skipped", "reason": "API not active"})
