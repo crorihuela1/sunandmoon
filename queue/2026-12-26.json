@@ -1,0 +1,463 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T17:53:43.002633Z",
+  "pillar_of_day": "availability_spotlight",
+  "active_platforms": [
+    "meta_facebook",
+    "meta_instagram"
+  ],
+  "inactive_platforms": [
+    "google_business_profile",
+    "linkedin",
+    "nextdoor",
+    "pinterest",
+    "threads",
+    "tiktok",
+    "x_twitter",
+    "youtube"
+  ],
+  "open_windows": [
+    {
+      "unit": "sun",
+      "start": "2026-12-26",
+      "end": "2027-02-20",
+      "nights": 56,
+      "score": 88,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "nights": 6,
+      "score": 20,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "full",
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "nights": 6,
+      "score": 20,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2027-03-01",
+      "end": "2027-03-11",
+      "nights": 10,
+      "score": 6,
+      "kind": "window",
+      "event_title": ""
+    }
+  ],
+  "top_stays": [
+    {
+      "unit": "sun",
+      "start": "2026-12-31",
+      "end": "2027-01-03",
+      "nights": 3,
+      "score": 26,
+      "kind": "event_stay",
+      "event_title": "First Day Hike"
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-31",
+      "end": "2027-01-04",
+      "nights": 4,
+      "score": 24,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-30",
+      "end": "2027-01-02",
+      "nights": 3,
+      "score": 23,
+      "kind": "event_stay",
+      "event_title": "New Year's Eve in Seaside"
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "nights": 6,
+      "score": 20,
+      "kind": "short_stay",
+      "event_title": ""
+    },
+    {
+      "unit": "full",
+      "start": "2026-12-26",
+      "end": "2027-01-01",
+      "nights": 6,
+      "score": 20,
+      "kind": "short_stay",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-01",
+      "end": "2027-01-05",
+      "nights": 4,
+      "score": 19,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-01",
+      "end": "2027-01-04",
+      "nights": 3,
+      "score": 17,
+      "kind": "weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-29",
+      "end": "2027-01-01",
+      "nights": 3,
+      "score": 15,
+      "kind": "event_stay",
+      "event_title": "New Year's Eve in Seaside"
+    }
+  ],
+  "upcoming_events": [
+    {
+      "title": "New Year's Eve in Seaside",
+      "start": "2026-12-31T00:00:00",
+      "end": "2026-12-31T00:00:00",
+      "description": "Central Square fills for the town's family celebration, arts and crafts and face painting from 4 PM, live music building through the evening, and fireworks over the Gulf at 9 PM. Free and open to all \u00b7 5-min walk or drive.",
+      "location": "Seaside",
+      "url": "https://seasidefl.com/event/seaside-new-years-eve-celebration",
+      "recurring": ""
+    },
+    {
+      "title": "Baytowne Wharf New Year's Eve Countdown",
+      "start": "2026-12-31T00:00:00",
+      "end": "2026-12-31T00:00:00",
+      "description": "The Village of Baytowne Wharf rings in 2027 with a family celebration and DJ Q$ from 6 PM, live music from The Party Feels starting at 7 PM, a family fireworks show at 8 PM, and a midnight fireworks finale over the lagoon \u00b7 35-min drive west",
+      "location": "Sandestin",
+      "url": "https://www.sandestin.com/things-to-do/events/baytowne-nye-countdown",
+      "recurring": ""
+    },
+    {
+      "title": "First Day Hike",
+      "start": "2027-01-01T00:00:00",
+      "end": "2027-01-01T00:00:00",
+      "description": "Ring in the new year with a ranger-led walk along the mile-long Dune Lake Trail through one of Florida's rare coastal dune lake ecosystems, 9\u201311 AM \u00b7 regular park entry fee, about $5 per vehicle \u00b7 15-min drive west",
+      "location": "Grayton Beach State Park",
+      "url": "https://www.floridastateparks.org/events/grayton-beach-first-day-hike-2027",
+      "recurring": ""
+    },
+    {
+      "title": "30A Songwriters Festival",
+      "start": "2027-01-15T00:00:00",
+      "end": "2027-01-18T00:00:00",
+      "description": "18th annual \u00b7 MLK weekend \u00b7 songwriters across 30A's intimate listening rooms in Seaside, Rosemary, Alys, WaterColor, Grayton and more, with headliners including St. Paul & The Broken Bones, Gillian Welch & David Rawlings, and S.G. Goodman \u00b7 benefits the Cultural Arts Alliance \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://www.30asongwritersfestival.com/",
+      "recurring": ""
+    },
+    {
+      "title": "Seaside School Half Marathon & 5K",
+      "start": "2027-02-11T00:00:00",
+      "end": "2027-02-14T00:00:00",
+      "description": "Race weekend through the heart of Seaside, with packet pickup and an expo starting Feb 11 and race day Sunday the 14th \u2014 half marathon at 7 AM, 5K at 7:30 AM \u00b7 benefits Seaside School \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://runsignup.com/Race/FL/Seaside/SeasideSchoolHalfMarathonand5K",
+      "recurring": ""
+    },
+    {
+      "title": "Seaside Farmers Market",
+      "start": "2026-12-26T00:00:00",
+      "end": null,
+      "description": "Year-Round \u00b7 Sat 9\u20131 \u00b7 Saturdays year-round, 9 AM\u20131 PM at the Seaside Amphitheater, with a second Tuesday market added each June and July \u00b7 local growers, artisan cheeses and breads, craft chefs, and live acoustic music \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://30a.com/locations/seaside-farmers-market/",
+      "recurring": "Sat"
+    },
+    {
+      "title": "30A Farmers' Market",
+      "start": "2026-12-27T00:00:00",
+      "end": null,
+      "description": "Year-Round \u00b7 Sun 9\u20131 \u00b7 About 30 vendors on Barrett Square every Sunday, 9 AM\u20131 PM \u2014 local produce and micro-greens, Gulf seafood off the boat, artisan breads and sweets, grass-fed beef, tupelo honey \u00b7 pet-friendly \u00b7 a great Sunday-morning outing \u00b7 15-min drive east",
+      "location": "Rosemary Beach",
+      "url": "https://www.visitsouthwalton.com/events/30a-farmers-market-rosemary-beach",
+      "recurring": "Sun"
+    },
+    {
+      "title": "Sounds of Seaside Concert Series",
+      "start": "2026-12-30T00:00:00",
+      "end": null,
+      "description": "Through Dec 30 \u00b7 Wed 4\u20136 PM \u00b7 Free Wednesday-evening concerts on the Seaside Amphitheater lawn, 4\u20136 PM, running through the holidays with Flow Tribe closing out the year Dec 30 \u00b7 free and open to all ages \u00b7 bring blankets and chairs, snacks and drinks welcome \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://seasidefl.com/events/",
+      "recurring": "Wed"
+    }
+  ],
+  "new_bookings": [
+    {
+      "unit": "sun",
+      "start": "2027-03-28",
+      "end": "2027-03-29"
+    },
+    {
+      "unit": "full",
+      "start": "2027-03-28",
+      "end": "2027-03-29"
+    }
+  ],
+  "briefs": [
+    {
+      "id": "avail-sun-2026-12-31",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Thu Dec 31 \u2013 Sat Jan 2 (3 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2026-12-31",
+        "end": "2027-01-03",
+        "nights": 3,
+        "score": 26,
+        "kind": "event_stay",
+        "event_title": "First Day Hike"
+      },
+      "event": {
+        "title": "First Day Hike",
+        "start": "2027-01-01T00:00:00",
+        "end": "2027-01-01T00:00:00",
+        "description": "Ring in the new year with a ranger-led walk along the mile-long Dune Lake Trail through one of Florida's rare coastal dune lake ecosystems, 9\u201311 AM \u00b7 regular park entry fee, about $5 per vehicle \u00b7 15-min drive west",
+        "location": "Grayton Beach State Park",
+        "url": "https://www.floridastateparks.org/events/grayton-beach-first-day-hike-2027",
+        "recurring": ""
+      },
+      "event_summary": "First Day Hike, Fri Jan 1",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/001.jpg",
+      "alt_text": "Golden Sun cottage at dusk, warm light in the windows, tall palms in the foreground.",
+      "photo_shows": "the cottage exterior at dusk",
+      "copy": {
+        "instagram": "Golden Sun is open Thu Dec 31 \u2013 Sat Jan 2, three nights to close one year and open the next.\n\nNew Year's morning, Grayton Beach State Park hosts a ranger-led First Day Hike along the mile-long Dune Lake Trail, 9\u201311 AM, about $5 per vehicle, 15 minutes west.\n\nCoffee on the covered back patio first, then the walk.\n\nBook direct \u2014 link in bio.",
+        "facebook": "Golden Sun has Thu Dec 31 \u2013 Sat Jan 2 open (3 nights), which puts you 15 minutes from Grayton Beach State Park's ranger-led First Day Hike on Fri Jan 1, 9\u201311 AM along the Dune Lake Trail (about $5 per vehicle). Coffee on the back patio, then a mile through the dunes to start the year: book direct at https://book.sunandmoon30a.com"
+      },
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #WeekendGetaway #VacationRental #BeachHouse #GulfCoast #Seagrove #NewYears",
+      "copy_source": "claude"
+    },
+    {
+      "id": "avail-full-2026-12-26",
+      "pillar": "availability_spotlight",
+      "unit": "full",
+      "unit_label": "The whole property",
+      "unit_angle": "both cottages together \u2014 six bedrooms, one address, room for sixteen",
+      "open_dates": "Sat Dec 26 \u2013 Thu 31 (6 nights)",
+      "window": {
+        "unit": "full",
+        "start": "2026-12-26",
+        "end": "2027-01-01",
+        "nights": 6,
+        "score": 20,
+        "kind": "short_stay",
+        "event_title": ""
+      },
+      "event": {
+        "title": "New Year's Eve in Seaside",
+        "start": "2026-12-31T00:00:00",
+        "end": "2026-12-31T00:00:00",
+        "description": "Central Square fills for the town's family celebration, arts and crafts and face painting from 4 PM, live music building through the evening, and fireworks over the Gulf at 9 PM. Free and open to all \u00b7 5-min walk or drive.",
+        "location": "Seaside",
+        "url": "https://seasidefl.com/event/seaside-new-years-eve-celebration",
+        "recurring": ""
+      },
+      "event_summary": "New Year's Eve in Seaside, Thu Dec 31",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/images/sunset-seagrove.jpg",
+      "alt_text": "An adult and child silhouetted on the beach at sunset, the sun low over the Gulf.",
+      "photo_shows": "the beach at sunset",
+      "copy": {
+        "instagram": "Six bedrooms, four baths, sixteen people, one address on Crystal Court \u2014 Golden Sun and Blue Moon side by side, open Sat Dec 26 \u2013 Thu Dec 31 (6 nights).\n\nSeaside's New Year's Eve celebration is Thu Dec 31: music through the evening, fireworks over the Gulf at 9 PM, five minutes away.\n\nNo one sleeping across town from everyone else.\n\nBook the whole property direct \u2014 link in bio.",
+        "facebook": "Both cottages are open together Sat Dec 26 \u2013 Thu Dec 31 (6 nights) \u2014 six bedrooms, four baths, room for sixteen, all on the same quiet lane in Seagrove, so the whole group stays at one address. Seaside's free New Year's Eve celebration is Thu Dec 31 with fireworks over the Gulf at 9 PM, a 5-minute walk or drive: https://book.sunandmoon30a.com"
+      },
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #VacationRental #BeachHouse #GulfCoast #30A #FamilyReunion #SeagroveBeach",
+      "copy_source": "claude"
+    }
+  ],
+  "posts": [
+    {
+      "platform": "meta_instagram",
+      "id": "avail-sun-2026-12-31",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Thu Dec 31 \u2013 Sat Jan 2 (3 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2026-12-31",
+        "end": "2027-01-03",
+        "nights": 3,
+        "score": 26,
+        "kind": "event_stay",
+        "event_title": "First Day Hike"
+      },
+      "event": {
+        "title": "First Day Hike",
+        "start": "2027-01-01T00:00:00",
+        "end": "2027-01-01T00:00:00",
+        "description": "Ring in the new year with a ranger-led walk along the mile-long Dune Lake Trail through one of Florida's rare coastal dune lake ecosystems, 9\u201311 AM \u00b7 regular park entry fee, about $5 per vehicle \u00b7 15-min drive west",
+        "location": "Grayton Beach State Park",
+        "url": "https://www.floridastateparks.org/events/grayton-beach-first-day-hike-2027",
+        "recurring": ""
+      },
+      "event_summary": "First Day Hike, Fri Jan 1",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/001.jpg",
+      "alt_text": "Golden Sun cottage at dusk, warm light in the windows, tall palms in the foreground.",
+      "photo_shows": "the cottage exterior at dusk",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #WeekendGetaway #VacationRental #BeachHouse #GulfCoast #Seagrove #NewYears",
+      "copy_source": "claude",
+      "copy": "Golden Sun is open Thu Dec 31 \u2013 Sat Jan 2, three nights to close one year and open the next.\n\nNew Year's morning, Grayton Beach State Park hosts a ranger-led First Day Hike along the mile-long Dune Lake Trail, 9\u201311 AM, about $5 per vehicle, 15 minutes west.\n\nCoffee on the covered back patio first, then the walk.\n\nBook direct \u2014 link in bio."
+    },
+    {
+      "platform": "meta_instagram",
+      "id": "avail-full-2026-12-26",
+      "pillar": "availability_spotlight",
+      "unit": "full",
+      "unit_label": "The whole property",
+      "unit_angle": "both cottages together \u2014 six bedrooms, one address, room for sixteen",
+      "open_dates": "Sat Dec 26 \u2013 Thu 31 (6 nights)",
+      "window": {
+        "unit": "full",
+        "start": "2026-12-26",
+        "end": "2027-01-01",
+        "nights": 6,
+        "score": 20,
+        "kind": "short_stay",
+        "event_title": ""
+      },
+      "event": {
+        "title": "New Year's Eve in Seaside",
+        "start": "2026-12-31T00:00:00",
+        "end": "2026-12-31T00:00:00",
+        "description": "Central Square fills for the town's family celebration, arts and crafts and face painting from 4 PM, live music building through the evening, and fireworks over the Gulf at 9 PM. Free and open to all \u00b7 5-min walk or drive.",
+        "location": "Seaside",
+        "url": "https://seasidefl.com/event/seaside-new-years-eve-celebration",
+        "recurring": ""
+      },
+      "event_summary": "New Year's Eve in Seaside, Thu Dec 31",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/images/sunset-seagrove.jpg",
+      "alt_text": "An adult and child silhouetted on the beach at sunset, the sun low over the Gulf.",
+      "photo_shows": "the beach at sunset",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #VacationRental #BeachHouse #GulfCoast #30A #FamilyReunion #SeagroveBeach",
+      "copy_source": "claude",
+      "copy": "Six bedrooms, four baths, sixteen people, one address on Crystal Court \u2014 Golden Sun and Blue Moon side by side, open Sat Dec 26 \u2013 Thu Dec 31 (6 nights).\n\nSeaside's New Year's Eve celebration is Thu Dec 31: music through the evening, fireworks over the Gulf at 9 PM, five minutes away.\n\nNo one sleeping across town from everyone else.\n\nBook the whole property direct \u2014 link in bio."
+    },
+    {
+      "platform": "meta_facebook",
+      "id": "avail-sun-2026-12-31",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Thu Dec 31 \u2013 Sat Jan 2 (3 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2026-12-31",
+        "end": "2027-01-03",
+        "nights": 3,
+        "score": 26,
+        "kind": "event_stay",
+        "event_title": "First Day Hike"
+      },
+      "event": {
+        "title": "First Day Hike",
+        "start": "2027-01-01T00:00:00",
+        "end": "2027-01-01T00:00:00",
+        "description": "Ring in the new year with a ranger-led walk along the mile-long Dune Lake Trail through one of Florida's rare coastal dune lake ecosystems, 9\u201311 AM \u00b7 regular park entry fee, about $5 per vehicle \u00b7 15-min drive west",
+        "location": "Grayton Beach State Park",
+        "url": "https://www.floridastateparks.org/events/grayton-beach-first-day-hike-2027",
+        "recurring": ""
+      },
+      "event_summary": "First Day Hike, Fri Jan 1",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/001.jpg",
+      "alt_text": "Golden Sun cottage at dusk, warm light in the windows, tall palms in the foreground.",
+      "photo_shows": "the cottage exterior at dusk",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #WeekendGetaway #VacationRental #BeachHouse #GulfCoast #Seagrove #NewYears",
+      "copy_source": "claude",
+      "copy": "Golden Sun has Thu Dec 31 \u2013 Sat Jan 2 open (3 nights), which puts you 15 minutes from Grayton Beach State Park's ranger-led First Day Hike on Fri Jan 1, 9\u201311 AM along the Dune Lake Trail (about $5 per vehicle). Coffee on the back patio, then a mile through the dunes to start the year: book direct at https://book.sunandmoon30a.com"
+    },
+    {
+      "platform": "meta_facebook",
+      "id": "avail-full-2026-12-26",
+      "pillar": "availability_spotlight",
+      "unit": "full",
+      "unit_label": "The whole property",
+      "unit_angle": "both cottages together \u2014 six bedrooms, one address, room for sixteen",
+      "open_dates": "Sat Dec 26 \u2013 Thu 31 (6 nights)",
+      "window": {
+        "unit": "full",
+        "start": "2026-12-26",
+        "end": "2027-01-01",
+        "nights": 6,
+        "score": 20,
+        "kind": "short_stay",
+        "event_title": ""
+      },
+      "event": {
+        "title": "New Year's Eve in Seaside",
+        "start": "2026-12-31T00:00:00",
+        "end": "2026-12-31T00:00:00",
+        "description": "Central Square fills for the town's family celebration, arts and crafts and face painting from 4 PM, live music building through the evening, and fireworks over the Gulf at 9 PM. Free and open to all \u00b7 5-min walk or drive.",
+        "location": "Seaside",
+        "url": "https://seasidefl.com/event/seaside-new-years-eve-celebration",
+        "recurring": ""
+      },
+      "event_summary": "New Year's Eve in Seaside, Thu Dec 31",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/images/sunset-seagrove.jpg",
+      "alt_text": "An adult and child silhouetted on the beach at sunset, the sun low over the Gulf.",
+      "photo_shows": "the beach at sunset",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #VacationRental #BeachHouse #GulfCoast #30A #FamilyReunion #SeagroveBeach",
+      "copy_source": "claude",
+      "copy": "Both cottages are open together Sat Dec 26 \u2013 Thu Dec 31 (6 nights) \u2014 six bedrooms, four baths, room for sixteen, all on the same quiet lane in Seagrove, so the whole group stays at one address. Seaside's free New Year's Eve celebration is Thu Dec 31 with fireworks over the Gulf at 9 PM, a 5-minute walk or drive: https://book.sunandmoon30a.com"
+    }
+  ],
+  "busy_map": {
+    "sun": [
+      [
+        "2027-02-20",
+        "2027-03-15"
+      ],
+      [
+        "2027-03-27",
+        "2027-03-29"
+      ]
+    ],
+    "moon": [
+      [
+        "2027-01-01",
+        "2027-03-01"
+      ]
+    ],
+    "full": [
+      [
+        "2027-01-01",
+        "2027-03-15"
+      ],
+      [
+        "2027-03-27",
+        "2027-03-29"
+      ]
+    ]
+  }
+}
