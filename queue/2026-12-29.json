@@ -1,0 +1,472 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T20:33:53.834340Z",
+  "pillar_of_day": "availability_spotlight",
+  "active_platforms": [
+    "meta_facebook",
+    "meta_instagram"
+  ],
+  "inactive_platforms": [
+    "google_business_profile",
+    "linkedin",
+    "nextdoor",
+    "pinterest",
+    "threads",
+    "tiktok",
+    "x_twitter",
+    "youtube"
+  ],
+  "open_windows": [
+    {
+      "unit": "sun",
+      "start": "2026-12-29",
+      "end": "2027-02-20",
+      "nights": 53,
+      "score": 85,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2027-03-01",
+      "end": "2027-03-14",
+      "nights": 13,
+      "score": 12,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-29",
+      "end": "2027-01-01",
+      "nights": 3,
+      "score": 11,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "full",
+      "start": "2026-12-29",
+      "end": "2027-01-01",
+      "nights": 3,
+      "score": 11,
+      "kind": "window",
+      "event_title": ""
+    }
+  ],
+  "top_stays": [
+    {
+      "unit": "sun",
+      "start": "2026-12-31",
+      "end": "2027-01-03",
+      "nights": 3,
+      "score": 26,
+      "kind": "event_stay",
+      "event_title": "First Day Hike"
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-31",
+      "end": "2027-01-04",
+      "nights": 4,
+      "score": 24,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2026-12-30",
+      "end": "2027-01-02",
+      "nights": 3,
+      "score": 23,
+      "kind": "event_stay",
+      "event_title": "New Year's Eve in Seaside"
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-01",
+      "end": "2027-01-05",
+      "nights": 4,
+      "score": 19,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-01",
+      "end": "2027-01-04",
+      "nights": 3,
+      "score": 17,
+      "kind": "weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2026-12-29",
+      "end": "2027-01-01",
+      "nights": 3,
+      "score": 15,
+      "kind": "event_stay",
+      "event_title": "New Year's Eve in Seaside"
+    },
+    {
+      "unit": "full",
+      "start": "2026-12-29",
+      "end": "2027-01-01",
+      "nights": 3,
+      "score": 15,
+      "kind": "event_stay",
+      "event_title": "New Year's Eve in Seaside"
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-07",
+      "end": "2027-01-11",
+      "nights": 4,
+      "score": 14,
+      "kind": "long_weekend",
+      "event_title": ""
+    }
+  ],
+  "upcoming_events": [
+    {
+      "title": "New Year's Eve in Seaside",
+      "start": "2026-12-31T00:00:00",
+      "end": "2026-12-31T00:00:00",
+      "description": "Central Square fills for the town's family celebration, arts and crafts and face painting from 4 PM, live music building through the evening, and fireworks over the Gulf at 9 PM. Free and open to all \u00b7 5-min walk or drive.",
+      "location": "Seaside",
+      "url": "https://seasidefl.com/event/seaside-new-years-eve-celebration",
+      "recurring": ""
+    },
+    {
+      "title": "Baytowne Wharf New Year's Eve Countdown",
+      "start": "2026-12-31T00:00:00",
+      "end": "2026-12-31T00:00:00",
+      "description": "The Village of Baytowne Wharf rings in 2027 with a family celebration from 6 PM, live music from The Party Feels, a family fireworks show at 8 PM, and a midnight fireworks finale over the lagoon \u00b7 35-min drive west",
+      "location": "Sandestin",
+      "url": "https://www.sandestin.com/things-to-do/events/baytowne-nye-countdown",
+      "recurring": ""
+    },
+    {
+      "title": "First Day Hike",
+      "start": "2027-01-01T00:00:00",
+      "end": "2027-01-01T00:00:00",
+      "description": "Ring in the new year with a ranger-led walk along the mile-long Dune Lake Trail through one of Florida's rare coastal dune lake ecosystems, 9\u201311 AM \u00b7 regular park entry fee, about $5 per vehicle \u00b7 15-min drive west",
+      "location": "Grayton Beach State Park",
+      "url": "https://www.floridastateparks.org/events/grayton-beach-first-day-hike-2027",
+      "recurring": ""
+    },
+    {
+      "title": "30A Songwriters Festival",
+      "start": "2027-01-15T00:00:00",
+      "end": "2027-01-18T00:00:00",
+      "description": "18th annual \u00b7 MLK weekend \u00b7 songwriters across 30A's intimate listening rooms in Seaside, Rosemary, Alys, WaterColor, Grayton and more, with headliners including St. Paul & The Broken Bones, Gillian Welch & David Rawlings, and S.G. Goodman \u00b7 benefits the Cultural Arts Alliance \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://www.30asongwritersfestival.com/",
+      "recurring": ""
+    },
+    {
+      "title": "Seaside School Half Marathon & 5K",
+      "start": "2027-02-11T00:00:00",
+      "end": "2027-02-14T00:00:00",
+      "description": "Race weekend through the heart of Seaside, with packet pickup and an expo starting Feb 11 and race day Sunday the 14th \u2014 half marathon at 7 AM, 5K at 7:30 AM \u00b7 benefits Seaside School \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://runsignup.com/Race/FL/Seaside/SeasideSchoolHalfMarathonand5K",
+      "recurring": ""
+    },
+    {
+      "title": "30A Wine Festival",
+      "start": "2027-02-17T00:00:00",
+      "end": "2027-02-21T00:00:00",
+      "description": "Alys Beach's wine week returns for its 15th year \u2014 a wine dinner, an oysters and champagne evening at Arboleda Park, and a Grand Tasting of 80+ wines Saturday afternoon, 3:30\u20136:30 PM, closing with a Sunday ros\u00e9 and croquet finale \u00b7 benefits the Children's Volunteer Health Network \u00b7 15-min drive east",
+      "location": "Alys Beach",
+      "url": "https://www.30awinefestival.com/",
+      "recurring": ""
+    },
+    {
+      "title": "Sounds of Seaside Concert Series",
+      "start": "2026-12-30T00:00:00",
+      "end": null,
+      "description": "Through Dec 30 \u00b7 Wed 4\u20136 PM \u00b7 Free Wednesday-evening concerts on the Seaside Amphitheater lawn, 4\u20136 PM, running through the holidays with Flow Tribe closing out the year Dec 30 \u00b7 free and open to all ages \u00b7 bring blankets and chairs, snacks and drinks welcome \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://seasidefl.com/events/",
+      "recurring": "Wed"
+    },
+    {
+      "title": "Seaside Farmers Market",
+      "start": "2027-01-02T00:00:00",
+      "end": null,
+      "description": "Year-Round \u00b7 Sat 9\u20131 \u00b7 Saturdays year-round, 9 AM\u20131 PM at the Seaside Amphitheater, with a second Tuesday market added each June and July \u00b7 local growers, artisan cheeses and breads, craft chefs, and live acoustic music \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://30a.com/locations/seaside-farmers-market/",
+      "recurring": "Sat"
+    },
+    {
+      "title": "30A Farmers' Market",
+      "start": "2027-01-03T00:00:00",
+      "end": null,
+      "description": "Year-Round \u00b7 Sun 9\u20131 \u00b7 About 30 vendors on Barrett Square every Sunday, 9 AM\u20131 PM \u2014 local produce and micro-greens, Gulf seafood off the boat, artisan breads and sweets, grass-fed beef, tupelo honey \u00b7 pet-friendly \u00b7 a great Sunday-morning outing \u00b7 15-min drive east",
+      "location": "Rosemary Beach",
+      "url": "https://www.visitsouthwalton.com/events/30a-farmers-market-rosemary-beach",
+      "recurring": "Sun"
+    }
+  ],
+  "new_bookings": [
+    {
+      "unit": "sun",
+      "start": "2027-03-31",
+      "end": "2027-04-01"
+    },
+    {
+      "unit": "full",
+      "start": "2027-03-31",
+      "end": "2027-04-01"
+    }
+  ],
+  "briefs": [
+    {
+      "id": "avail-sun-2027-02-10",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Wed Feb 10 \u2013 Sun 14 (5 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2027-02-10",
+        "end": "2027-02-15",
+        "nights": 5,
+        "score": 10,
+        "kind": "event_stay",
+        "event_title": "Seaside School Half Marathon & 5K"
+      },
+      "event": {
+        "title": "Seaside School Half Marathon & 5K",
+        "start": "2027-02-11T00:00:00",
+        "end": "2027-02-14T00:00:00",
+        "description": "Race weekend through the heart of Seaside, with packet pickup and an expo starting Feb 11 and race day Sunday the 14th \u2014 half marathon at 7 AM, 5K at 7:30 AM \u00b7 benefits Seaside School \u00b7 5-min walk or drive",
+        "location": "",
+        "url": "https://runsignup.com/Race/FL/Seaside/SeasideSchoolHalfMarathonand5K",
+        "recurring": ""
+      },
+      "event_summary": "Seaside School Half Marathon & 5K, Feb 11\u201314",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/021.jpg",
+      "alt_text": "Golden Sun's open living room in white and pale linen, looking through to the kitchen.",
+      "photo_shows": "the open living room and kitchen",
+      "copy": {
+        "instagram": "Golden Sun is open Wed Feb 10 \u2013 Sun 14, five nights.\n\nRace weekend in Seaside lands right in the middle of it: expo and packet pickup from Feb 11, half marathon at 7 AM Sunday the 14th, 5K at 7:30. Seaside is five minutes by car.\n\nThree bedrooms, a full kitchen for the night-before pasta, and somewhere soft to land after.\n\nLink in bio to book direct.",
+        "facebook": "Golden Sun has five nights open, Wed Feb 10 \u2013 Sun 14 \u2014 which puts you in a three-bedroom cottage in Seagrove for the Seaside School Half Marathon & 5K, with the expo starting Feb 11 and race morning Sunday the 14th (Seaside is about five minutes by car). Full kitchen for the carb-loading, live availability and real prices at https://book.sunandmoon30a.com."
+      },
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #GulfCoast #30A #30Aliving #Seaside30A",
+      "copy_source": "claude"
+    },
+    {
+      "id": "avail-sun-2026-12-31",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Thu Dec 31 \u2013 Sat Jan 2 (3 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2026-12-31",
+        "end": "2027-01-03",
+        "nights": 3,
+        "score": 26,
+        "kind": "event_stay",
+        "event_title": "First Day Hike"
+      },
+      "event": {
+        "title": "First Day Hike",
+        "start": "2027-01-01T00:00:00",
+        "end": "2027-01-01T00:00:00",
+        "description": "Ring in the new year with a ranger-led walk along the mile-long Dune Lake Trail through one of Florida's rare coastal dune lake ecosystems, 9\u201311 AM \u00b7 regular park entry fee, about $5 per vehicle \u00b7 15-min drive west",
+        "location": "Grayton Beach State Park",
+        "url": "https://www.floridastateparks.org/events/grayton-beach-first-day-hike-2027",
+        "recurring": ""
+      },
+      "event_summary": "First Day Hike, Fri Jan 1",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/030.jpg",
+      "alt_text": "A king bedroom at Golden Sun with white bedding, a wall-mounted TV and a woven pendant light.",
+      "photo_shows": "a king bedroom",
+      "copy": {
+        "instagram": "Three nights left at Golden Sun to close out the year: Thu Dec 31 \u2013 Sat Jan 2.\n\nNew Year's Day starts with the ranger-led First Day Hike at Grayton Beach State Park, 9\u201311 AM on the dune lake trail, a 15-minute drive west.\n\nThen back to a king bed and a quiet lane in Seagrove.\n\nLink in bio \u2014 book direct, real prices, instant confirmation.",
+        "facebook": "Golden Sun is open Thu Dec 31 \u2013 Sat Jan 2, three nights to end the year in Seagrove \u2014 close enough to start January 1 on the ranger-led First Day Hike at Grayton Beach State Park (9\u201311 AM, about a 15-minute drive west). Book direct for live availability and real prices: https://book.sunandmoon30a.com"
+      },
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #30A #30Aliving #Seaside30A #Seagrove",
+      "copy_source": "claude"
+    }
+  ],
+  "posts": [
+    {
+      "platform": "meta_instagram",
+      "id": "avail-sun-2027-02-10",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Wed Feb 10 \u2013 Sun 14 (5 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2027-02-10",
+        "end": "2027-02-15",
+        "nights": 5,
+        "score": 10,
+        "kind": "event_stay",
+        "event_title": "Seaside School Half Marathon & 5K"
+      },
+      "event": {
+        "title": "Seaside School Half Marathon & 5K",
+        "start": "2027-02-11T00:00:00",
+        "end": "2027-02-14T00:00:00",
+        "description": "Race weekend through the heart of Seaside, with packet pickup and an expo starting Feb 11 and race day Sunday the 14th \u2014 half marathon at 7 AM, 5K at 7:30 AM \u00b7 benefits Seaside School \u00b7 5-min walk or drive",
+        "location": "",
+        "url": "https://runsignup.com/Race/FL/Seaside/SeasideSchoolHalfMarathonand5K",
+        "recurring": ""
+      },
+      "event_summary": "Seaside School Half Marathon & 5K, Feb 11\u201314",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/021.jpg",
+      "alt_text": "Golden Sun's open living room in white and pale linen, looking through to the kitchen.",
+      "photo_shows": "the open living room and kitchen",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #GulfCoast #30A #30Aliving #Seaside30A",
+      "copy_source": "claude",
+      "copy": "Golden Sun is open Wed Feb 10 \u2013 Sun 14, five nights.\n\nRace weekend in Seaside lands right in the middle of it: expo and packet pickup from Feb 11, half marathon at 7 AM Sunday the 14th, 5K at 7:30. Seaside is five minutes by car.\n\nThree bedrooms, a full kitchen for the night-before pasta, and somewhere soft to land after.\n\nLink in bio to book direct."
+    },
+    {
+      "platform": "meta_instagram",
+      "id": "avail-sun-2026-12-31",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Thu Dec 31 \u2013 Sat Jan 2 (3 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2026-12-31",
+        "end": "2027-01-03",
+        "nights": 3,
+        "score": 26,
+        "kind": "event_stay",
+        "event_title": "First Day Hike"
+      },
+      "event": {
+        "title": "First Day Hike",
+        "start": "2027-01-01T00:00:00",
+        "end": "2027-01-01T00:00:00",
+        "description": "Ring in the new year with a ranger-led walk along the mile-long Dune Lake Trail through one of Florida's rare coastal dune lake ecosystems, 9\u201311 AM \u00b7 regular park entry fee, about $5 per vehicle \u00b7 15-min drive west",
+        "location": "Grayton Beach State Park",
+        "url": "https://www.floridastateparks.org/events/grayton-beach-first-day-hike-2027",
+        "recurring": ""
+      },
+      "event_summary": "First Day Hike, Fri Jan 1",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/030.jpg",
+      "alt_text": "A king bedroom at Golden Sun with white bedding, a wall-mounted TV and a woven pendant light.",
+      "photo_shows": "a king bedroom",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #30A #30Aliving #Seaside30A #Seagrove",
+      "copy_source": "claude",
+      "copy": "Three nights left at Golden Sun to close out the year: Thu Dec 31 \u2013 Sat Jan 2.\n\nNew Year's Day starts with the ranger-led First Day Hike at Grayton Beach State Park, 9\u201311 AM on the dune lake trail, a 15-minute drive west.\n\nThen back to a king bed and a quiet lane in Seagrove.\n\nLink in bio \u2014 book direct, real prices, instant confirmation."
+    },
+    {
+      "platform": "meta_facebook",
+      "id": "avail-sun-2027-02-10",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Wed Feb 10 \u2013 Sun 14 (5 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2027-02-10",
+        "end": "2027-02-15",
+        "nights": 5,
+        "score": 10,
+        "kind": "event_stay",
+        "event_title": "Seaside School Half Marathon & 5K"
+      },
+      "event": {
+        "title": "Seaside School Half Marathon & 5K",
+        "start": "2027-02-11T00:00:00",
+        "end": "2027-02-14T00:00:00",
+        "description": "Race weekend through the heart of Seaside, with packet pickup and an expo starting Feb 11 and race day Sunday the 14th \u2014 half marathon at 7 AM, 5K at 7:30 AM \u00b7 benefits Seaside School \u00b7 5-min walk or drive",
+        "location": "",
+        "url": "https://runsignup.com/Race/FL/Seaside/SeasideSchoolHalfMarathonand5K",
+        "recurring": ""
+      },
+      "event_summary": "Seaside School Half Marathon & 5K, Feb 11\u201314",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/021.jpg",
+      "alt_text": "Golden Sun's open living room in white and pale linen, looking through to the kitchen.",
+      "photo_shows": "the open living room and kitchen",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #GulfCoast #30A #30Aliving #Seaside30A",
+      "copy_source": "claude",
+      "copy": "Golden Sun has five nights open, Wed Feb 10 \u2013 Sun 14 \u2014 which puts you in a three-bedroom cottage in Seagrove for the Seaside School Half Marathon & 5K, with the expo starting Feb 11 and race morning Sunday the 14th (Seaside is about five minutes by car). Full kitchen for the carb-loading, live availability and real prices at https://book.sunandmoon30a.com."
+    },
+    {
+      "platform": "meta_facebook",
+      "id": "avail-sun-2026-12-31",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Thu Dec 31 \u2013 Sat Jan 2 (3 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2026-12-31",
+        "end": "2027-01-03",
+        "nights": 3,
+        "score": 26,
+        "kind": "event_stay",
+        "event_title": "First Day Hike"
+      },
+      "event": {
+        "title": "First Day Hike",
+        "start": "2027-01-01T00:00:00",
+        "end": "2027-01-01T00:00:00",
+        "description": "Ring in the new year with a ranger-led walk along the mile-long Dune Lake Trail through one of Florida's rare coastal dune lake ecosystems, 9\u201311 AM \u00b7 regular park entry fee, about $5 per vehicle \u00b7 15-min drive west",
+        "location": "Grayton Beach State Park",
+        "url": "https://www.floridastateparks.org/events/grayton-beach-first-day-hike-2027",
+        "recurring": ""
+      },
+      "event_summary": "First Day Hike, Fri Jan 1",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/030.jpg",
+      "alt_text": "A king bedroom at Golden Sun with white bedding, a wall-mounted TV and a woven pendant light.",
+      "photo_shows": "a king bedroom",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #30A #30Aliving #Seaside30A #Seagrove",
+      "copy_source": "claude",
+      "copy": "Golden Sun is open Thu Dec 31 \u2013 Sat Jan 2, three nights to end the year in Seagrove \u2014 close enough to start January 1 on the ranger-led First Day Hike at Grayton Beach State Park (9\u201311 AM, about a 15-minute drive west). Book direct for live availability and real prices: https://book.sunandmoon30a.com"
+    }
+  ],
+  "busy_map": {
+    "sun": [
+      [
+        "2027-02-20",
+        "2027-03-15"
+      ],
+      [
+        "2027-03-27",
+        "2027-04-01"
+      ]
+    ],
+    "moon": [
+      [
+        "2027-01-01",
+        "2027-03-01"
+      ]
+    ],
+    "full": [
+      [
+        "2027-01-01",
+        "2027-03-15"
+      ],
+      [
+        "2027-03-27",
+        "2027-04-01"
+      ]
+    ]
+  }
+}
