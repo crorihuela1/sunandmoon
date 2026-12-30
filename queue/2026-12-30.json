@@ -1,0 +1,453 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T23:21:13.201164Z",
+  "pillar_of_day": "availability_spotlight",
+  "active_platforms": [
+    "meta_facebook",
+    "meta_instagram"
+  ],
+  "inactive_platforms": [
+    "google_business_profile",
+    "linkedin",
+    "nextdoor",
+    "pinterest",
+    "threads",
+    "tiktok",
+    "x_twitter",
+    "youtube"
+  ],
+  "open_windows": [
+    {
+      "unit": "sun",
+      "start": "2027-01-03",
+      "end": "2027-02-20",
+      "nights": 48,
+      "score": 61,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2027-03-01",
+      "end": "2027-03-15",
+      "nights": 14,
+      "score": 12,
+      "kind": "window",
+      "event_title": ""
+    }
+  ],
+  "top_stays": [
+    {
+      "unit": "sun",
+      "start": "2027-01-07",
+      "end": "2027-01-11",
+      "nights": 4,
+      "score": 14,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-08",
+      "end": "2027-01-12",
+      "nights": 4,
+      "score": 14,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-07",
+      "end": "2027-01-10",
+      "nights": 3,
+      "score": 12,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-08",
+      "end": "2027-01-11",
+      "nights": 3,
+      "score": 12,
+      "kind": "weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-03",
+      "end": "2027-01-06",
+      "nights": 3,
+      "score": 10,
+      "kind": "event_stay",
+      "event_title": "New Year's Eve in Seaside"
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-14",
+      "end": "2027-01-19",
+      "nights": 5,
+      "score": 10,
+      "kind": "event_stay",
+      "event_title": "30A Songwriters Festival"
+    },
+    {
+      "unit": "sun",
+      "start": "2027-02-10",
+      "end": "2027-02-15",
+      "nights": 5,
+      "score": 10,
+      "kind": "event_stay",
+      "event_title": "Seaside School Half Marathon & 5K"
+    },
+    {
+      "unit": "sun",
+      "start": "2027-02-16",
+      "end": "2027-02-20",
+      "nights": 4,
+      "score": 7,
+      "kind": "event_stay",
+      "event_title": "30A Wine Festival"
+    }
+  ],
+  "upcoming_events": [
+    {
+      "title": "New Year's Eve in Seaside",
+      "start": "2026-12-31T00:00:00",
+      "end": "2026-12-31T00:00:00",
+      "description": "Central Square fills for the town's family celebration, arts and crafts and face painting from 4 PM, live music building through the evening, and fireworks over the Gulf at 9 PM. Free and open to all \u00b7 5-min walk or drive.",
+      "location": "Seaside",
+      "url": "https://seasidefl.com/event/seaside-new-years-eve-celebration",
+      "recurring": ""
+    },
+    {
+      "title": "Baytowne Wharf New Year's Eve Countdown",
+      "start": "2026-12-31T00:00:00",
+      "end": "2026-12-31T00:00:00",
+      "description": "The Village of Baytowne Wharf rings in 2027 with a family celebration from 6 PM, live music from The Party Feels, a family fireworks show at 8 PM, and a midnight fireworks finale over the lagoon \u00b7 35-min drive west",
+      "location": "Sandestin",
+      "url": "https://www.sandestin.com/things-to-do/events/baytowne-nye-countdown",
+      "recurring": ""
+    },
+    {
+      "title": "First Day Hike",
+      "start": "2027-01-01T00:00:00",
+      "end": "2027-01-01T00:00:00",
+      "description": "Ring in the new year with a ranger-led walk along the mile-long Dune Lake Trail through one of Florida's rare coastal dune lake ecosystems, 9\u201311 AM \u00b7 regular park entry fee, about $5 per vehicle \u00b7 15-min drive west",
+      "location": "Grayton Beach State Park",
+      "url": "https://www.floridastateparks.org/events/grayton-beach-first-day-hike-2027",
+      "recurring": ""
+    },
+    {
+      "title": "30A Songwriters Festival",
+      "start": "2027-01-15T00:00:00",
+      "end": "2027-01-18T00:00:00",
+      "description": "18th annual \u00b7 MLK weekend \u00b7 songwriters across 30A's intimate listening rooms in Seaside, Rosemary, Alys, WaterColor, Grayton and more, with headliners including St. Paul & The Broken Bones, Gillian Welch & David Rawlings, and S.G. Goodman \u00b7 benefits the Cultural Arts Alliance \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://www.30asongwritersfestival.com/",
+      "recurring": ""
+    },
+    {
+      "title": "Seaside School Half Marathon & 5K",
+      "start": "2027-02-11T00:00:00",
+      "end": "2027-02-14T00:00:00",
+      "description": "Race weekend through the heart of Seaside, with packet pickup and an expo starting Feb 11 and race day Sunday the 14th \u2014 half marathon at 7 AM, 5K at 7:30 AM \u00b7 benefits Seaside School \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://runsignup.com/Race/FL/Seaside/SeasideSchoolHalfMarathonand5K",
+      "recurring": ""
+    },
+    {
+      "title": "30A Wine Festival",
+      "start": "2027-02-17T00:00:00",
+      "end": "2027-02-21T00:00:00",
+      "description": "Alys Beach's wine week returns for its 15th year \u2014 a wine dinner, an oysters and champagne evening at Arboleda Park, and a Grand Tasting of 80+ wines Saturday afternoon, 3:30\u20136:30 PM, closing with a Sunday ros\u00e9 and croquet finale \u00b7 benefits the Children's Volunteer Health Network \u00b7 15-min drive east",
+      "location": "Alys Beach",
+      "url": "https://www.30awinefestival.com/",
+      "recurring": ""
+    },
+    {
+      "title": "Sounds of Seaside Concert Series",
+      "start": "2026-12-30T00:00:00",
+      "end": null,
+      "description": "Through Dec 30 \u00b7 Wed 4\u20136 PM \u00b7 Free Wednesday-evening concerts on the Seaside Amphitheater lawn, 4\u20136 PM, running through the holidays with Flow Tribe closing out the year Dec 30 \u00b7 free and open to all ages \u00b7 bring blankets and chairs, snacks and drinks welcome \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://seasidefl.com/events/",
+      "recurring": "Wed"
+    },
+    {
+      "title": "Seaside Farmers Market",
+      "start": "2027-01-02T00:00:00",
+      "end": null,
+      "description": "Year-Round \u00b7 Sat 9\u20131 \u00b7 Saturdays year-round, 9 AM\u20131 PM at the Seaside Amphitheater, with a second Tuesday market added each June and July \u00b7 local growers, artisan cheeses and breads, craft chefs, and live acoustic music \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://30a.com/locations/seaside-farmers-market/",
+      "recurring": "Sat"
+    },
+    {
+      "title": "30A Farmers' Market",
+      "start": "2027-01-03T00:00:00",
+      "end": null,
+      "description": "Year-Round \u00b7 Sun 9\u20131 \u00b7 About 30 vendors on Barrett Square every Sunday, 9 AM\u20131 PM \u2014 local produce and micro-greens, Gulf seafood off the boat, artisan breads and sweets, grass-fed beef, tupelo honey \u00b7 pet-friendly \u00b7 a great Sunday-morning outing \u00b7 15-min drive east",
+      "location": "Rosemary Beach",
+      "url": "https://www.visitsouthwalton.com/events/30a-farmers-market-rosemary-beach",
+      "recurring": "Sun"
+    }
+  ],
+  "new_bookings": [
+    {
+      "unit": "sun",
+      "start": "2026-12-31",
+      "end": "2027-01-03"
+    },
+    {
+      "unit": "sun",
+      "start": "2027-04-01",
+      "end": "2027-04-02"
+    },
+    {
+      "unit": "moon",
+      "start": "2027-04-01",
+      "end": "2027-04-02"
+    },
+    {
+      "unit": "full",
+      "start": "2026-12-31",
+      "end": "2027-01-01"
+    },
+    {
+      "unit": "full",
+      "start": "2027-04-01",
+      "end": "2027-04-02"
+    }
+  ],
+  "briefs": [
+    {
+      "id": "avail-sun-2027-01-07",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Thu Jan 7 \u2013 Sun 10 (4 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2027-01-07",
+        "end": "2027-01-11",
+        "nights": 4,
+        "score": 14,
+        "kind": "long_weekend",
+        "event_title": ""
+      },
+      "event": null,
+      "event_summary": null,
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/044.jpg",
+      "alt_text": "The private back patio at Golden Sun, a yellow umbrella and chairs behind a slatted wood fence.",
+      "photo_shows": "the private back patio",
+      "copy": {
+        "instagram": "Four nights open at Golden Sun: Thu Jan 7 \u2013 Sun 10.\n\nCoffee on the covered back patio while the lane is still quiet, the grill ready for whatever the day turns into.\n\nThree bedrooms, sleeps eight, three minutes from the beach access.\n\nBook direct \u2014 link in bio.",
+        "facebook": "Golden Sun has Thu Jan 7 \u2013 Sun 10 open, four nights of slow coffee on the covered back patio and early-January light on Crystal Court. Three bedrooms, sleeps eight, with live availability and real prices at https://book.sunandmoon30a.com."
+      },
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #30A #30Aliving #Seaside30A #Seagrove",
+      "copy_source": "claude"
+    },
+    {
+      "id": "avail-sun-2027-01-03",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Sun Jan 3 \u2013 Tue 5 (3 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2027-01-03",
+        "end": "2027-01-06",
+        "nights": 3,
+        "score": 10,
+        "kind": "event_stay",
+        "event_title": "New Year's Eve in Seaside"
+      },
+      "event": {
+        "title": "New Year's Eve in Seaside",
+        "start": "2026-12-31T00:00:00",
+        "end": "2026-12-31T00:00:00",
+        "description": "Central Square fills for the town's family celebration, arts and crafts and face painting from 4 PM, live music building through the evening, and fireworks over the Gulf at 9 PM. Free and open to all \u00b7 5-min walk or drive.",
+        "location": "Seaside",
+        "url": "https://seasidefl.com/event/seaside-new-years-eve-celebration",
+        "recurring": ""
+      },
+      "event_summary": "New Year's Eve in Seaside, Thu Dec 31",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/053.jpg",
+      "alt_text": "A king bed at Golden Sun made up in white with a grey throw, a lamp on the nightstand.",
+      "photo_shows": "a king bedroom",
+      "copy": {
+        "instagram": "After the fireworks over the Gulf on Thu Dec 31, Seaside goes quiet again.\n\nGolden Sun is open Sun Jan 3 \u2013 Tue 5, three nights in the calm first week of the year.\n\nTwo king bedrooms plus a queen, smart TVs in every room, Seaside five minutes by car.\n\nBook direct \u2014 link in bio.",
+        "facebook": "Seaside's New Year's Eve celebration lights up Central Square on Thu Dec 31 with fireworks over the Gulf at 9 PM \u2014 and once the crowd thins, Golden Sun is open Sun Jan 3 \u2013 Tue 5. Three quiet nights, two king bedrooms plus a queen, Seaside five minutes away: https://book.sunandmoon30a.com"
+      },
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #30Aliving #Seaside30A #Seagrove #EmeraldCoast",
+      "copy_source": "claude"
+    }
+  ],
+  "posts": [
+    {
+      "platform": "meta_instagram",
+      "id": "avail-sun-2027-01-07",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Thu Jan 7 \u2013 Sun 10 (4 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2027-01-07",
+        "end": "2027-01-11",
+        "nights": 4,
+        "score": 14,
+        "kind": "long_weekend",
+        "event_title": ""
+      },
+      "event": null,
+      "event_summary": null,
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/044.jpg",
+      "alt_text": "The private back patio at Golden Sun, a yellow umbrella and chairs behind a slatted wood fence.",
+      "photo_shows": "the private back patio",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #30A #30Aliving #Seaside30A #Seagrove",
+      "copy_source": "claude",
+      "copy": "Four nights open at Golden Sun: Thu Jan 7 \u2013 Sun 10.\n\nCoffee on the covered back patio while the lane is still quiet, the grill ready for whatever the day turns into.\n\nThree bedrooms, sleeps eight, three minutes from the beach access.\n\nBook direct \u2014 link in bio."
+    },
+    {
+      "platform": "meta_instagram",
+      "id": "avail-sun-2027-01-03",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Sun Jan 3 \u2013 Tue 5 (3 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2027-01-03",
+        "end": "2027-01-06",
+        "nights": 3,
+        "score": 10,
+        "kind": "event_stay",
+        "event_title": "New Year's Eve in Seaside"
+      },
+      "event": {
+        "title": "New Year's Eve in Seaside",
+        "start": "2026-12-31T00:00:00",
+        "end": "2026-12-31T00:00:00",
+        "description": "Central Square fills for the town's family celebration, arts and crafts and face painting from 4 PM, live music building through the evening, and fireworks over the Gulf at 9 PM. Free and open to all \u00b7 5-min walk or drive.",
+        "location": "Seaside",
+        "url": "https://seasidefl.com/event/seaside-new-years-eve-celebration",
+        "recurring": ""
+      },
+      "event_summary": "New Year's Eve in Seaside, Thu Dec 31",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/053.jpg",
+      "alt_text": "A king bed at Golden Sun made up in white with a grey throw, a lamp on the nightstand.",
+      "photo_shows": "a king bedroom",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #30Aliving #Seaside30A #Seagrove #EmeraldCoast",
+      "copy_source": "claude",
+      "copy": "After the fireworks over the Gulf on Thu Dec 31, Seaside goes quiet again.\n\nGolden Sun is open Sun Jan 3 \u2013 Tue 5, three nights in the calm first week of the year.\n\nTwo king bedrooms plus a queen, smart TVs in every room, Seaside five minutes by car.\n\nBook direct \u2014 link in bio."
+    },
+    {
+      "platform": "meta_facebook",
+      "id": "avail-sun-2027-01-07",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Thu Jan 7 \u2013 Sun 10 (4 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2027-01-07",
+        "end": "2027-01-11",
+        "nights": 4,
+        "score": 14,
+        "kind": "long_weekend",
+        "event_title": ""
+      },
+      "event": null,
+      "event_summary": null,
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/044.jpg",
+      "alt_text": "The private back patio at Golden Sun, a yellow umbrella and chairs behind a slatted wood fence.",
+      "photo_shows": "the private back patio",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #30A #30Aliving #Seaside30A #Seagrove",
+      "copy_source": "claude",
+      "copy": "Golden Sun has Thu Jan 7 \u2013 Sun 10 open, four nights of slow coffee on the covered back patio and early-January light on Crystal Court. Three bedrooms, sleeps eight, with live availability and real prices at https://book.sunandmoon30a.com."
+    },
+    {
+      "platform": "meta_facebook",
+      "id": "avail-sun-2027-01-03",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Sun Jan 3 \u2013 Tue 5 (3 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2027-01-03",
+        "end": "2027-01-06",
+        "nights": 3,
+        "score": 10,
+        "kind": "event_stay",
+        "event_title": "New Year's Eve in Seaside"
+      },
+      "event": {
+        "title": "New Year's Eve in Seaside",
+        "start": "2026-12-31T00:00:00",
+        "end": "2026-12-31T00:00:00",
+        "description": "Central Square fills for the town's family celebration, arts and crafts and face painting from 4 PM, live music building through the evening, and fireworks over the Gulf at 9 PM. Free and open to all \u00b7 5-min walk or drive.",
+        "location": "Seaside",
+        "url": "https://seasidefl.com/event/seaside-new-years-eve-celebration",
+        "recurring": ""
+      },
+      "event_summary": "New Year's Eve in Seaside, Thu Dec 31",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/053.jpg",
+      "alt_text": "A king bed at Golden Sun made up in white with a grey throw, a lamp on the nightstand.",
+      "photo_shows": "a king bedroom",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #30Aliving #Seaside30A #Seagrove #EmeraldCoast",
+      "copy_source": "claude",
+      "copy": "Seaside's New Year's Eve celebration lights up Central Square on Thu Dec 31 with fireworks over the Gulf at 9 PM \u2014 and once the crowd thins, Golden Sun is open Sun Jan 3 \u2013 Tue 5. Three quiet nights, two king bedrooms plus a queen, Seaside five minutes away: https://book.sunandmoon30a.com"
+    }
+  ],
+  "busy_map": {
+    "sun": [
+      [
+        "2026-12-31",
+        "2027-01-03"
+      ],
+      [
+        "2027-02-20",
+        "2027-03-15"
+      ],
+      [
+        "2027-03-27",
+        "2027-04-02"
+      ]
+    ],
+    "moon": [
+      [
+        "2027-01-01",
+        "2027-03-01"
+      ],
+      [
+        "2027-04-01",
+        "2027-04-02"
+      ]
+    ],
+    "full": [
+      [
+        "2026-12-31",
+        "2027-03-15"
+      ],
+      [
+        "2027-03-27",
+        "2027-04-02"
+      ]
+    ]
+  }
+}
