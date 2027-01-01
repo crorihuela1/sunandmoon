@@ -1,0 +1,356 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T20:37:42.118412Z",
+  "pillar_of_day": "local_guide",
+  "active_platforms": [
+    "meta_facebook",
+    "meta_instagram"
+  ],
+  "inactive_platforms": [
+    "google_business_profile",
+    "linkedin",
+    "nextdoor",
+    "pinterest",
+    "threads",
+    "tiktok",
+    "x_twitter",
+    "youtube"
+  ],
+  "open_windows": [
+    {
+      "unit": "sun",
+      "start": "2027-01-03",
+      "end": "2027-02-20",
+      "nights": 48,
+      "score": 65,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2027-03-01",
+      "end": "2027-03-17",
+      "nights": 16,
+      "score": 12,
+      "kind": "window",
+      "event_title": ""
+    }
+  ],
+  "top_stays": [
+    {
+      "unit": "sun",
+      "start": "2027-01-07",
+      "end": "2027-01-11",
+      "nights": 4,
+      "score": 14,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-08",
+      "end": "2027-01-12",
+      "nights": 4,
+      "score": 14,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-14",
+      "end": "2027-01-19",
+      "nights": 5,
+      "score": 14,
+      "kind": "event_stay",
+      "event_title": "30A Songwriters Festival"
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-07",
+      "end": "2027-01-10",
+      "nights": 3,
+      "score": 12,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-08",
+      "end": "2027-01-11",
+      "nights": 3,
+      "score": 12,
+      "kind": "weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-14",
+      "end": "2027-01-17",
+      "nights": 3,
+      "score": 10,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-03",
+      "end": "2027-01-06",
+      "nights": 3,
+      "score": 10,
+      "kind": "event_stay",
+      "event_title": "First Day Hike"
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-14",
+      "end": "2027-01-18",
+      "nights": 4,
+      "score": 10,
+      "kind": "long_weekend",
+      "event_title": ""
+    }
+  ],
+  "upcoming_events": [
+    {
+      "title": "First Day Hike",
+      "start": "2027-01-01T00:00:00",
+      "end": "2027-01-01T00:00:00",
+      "description": "Ring in the new year with a ranger-led walk along the mile-long Dune Lake Trail through one of Florida's rare coastal dune lake ecosystems, 9\u201311 AM \u00b7 regular park entry fee, about $5 per vehicle \u00b7 15-min drive west",
+      "location": "Grayton Beach State Park",
+      "url": "https://www.floridastateparks.org/events/grayton-beach-first-day-hike-2027",
+      "recurring": ""
+    },
+    {
+      "title": "30A Songwriters Festival",
+      "start": "2027-01-15T00:00:00",
+      "end": "2027-01-18T00:00:00",
+      "description": "18th annual \u00b7 over 160 songwriters fill 30 intimate listening rooms across Seaside, Rosemary Beach, Alys Beach, WaterColor and Grayton Beach from Friday through Monday, headlined by St. Paul & The Broken Bones, Gillian Welch & David Rawlings and S.G. Goodman. Tickets and the full venue schedule are at 30asongwritersfestival.com \u00b7 benefits the Cultural Arts Alliance \u00b7 5-min walk or drive.",
+      "location": "",
+      "url": "https://www.30asongwritersfestival.com/",
+      "recurring": ""
+    },
+    {
+      "title": "Seaside School Half Marathon & 5K",
+      "start": "2027-02-11T00:00:00",
+      "end": "2027-02-14T00:00:00",
+      "description": "Race weekend through the heart of Seaside \u2014 Taste of the Race Thursday, a kickoff party Friday, the expo and packet pickup Saturday, and race day Sunday the 14th: half marathon at 7 AM, 5K at 7:30 AM \u00b7 benefits Seaside School \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://runsignup.com/Race/FL/Seaside/SeasideSchoolHalfMarathonand5K",
+      "recurring": ""
+    },
+    {
+      "title": "30A Wine Festival",
+      "start": "2027-02-17T00:00:00",
+      "end": "2027-02-21T00:00:00",
+      "description": "Alys Beach's wine week returns for its 15th year \u2014 a wine dinner, an oysters and champagne evening at Arboleda Park, and a Grand Tasting of 80+ wines Saturday afternoon, 3:30\u20136:30 PM, closing with a Sunday ros\u00e9 and croquet finale \u00b7 benefits the Children's Volunteer Health Network \u00b7 15-min drive east",
+      "location": "Alys Beach",
+      "url": "https://www.30awinefestival.com/",
+      "recurring": ""
+    },
+    {
+      "title": "Sandestin Gumbo Festival",
+      "start": "2027-02-19T00:00:00",
+      "end": "2027-02-20T00:00:00",
+      "description": "38th annual \u00b7 a Friday-evening kickoff followed by Saturday's main event, noon\u20134 PM, with unlimited gumbo and Bloody Mary sampling, a cook-off with People's Choice voting, live music and kids' activities \u00b7 35-min drive west",
+      "location": "Village of Baytowne Wharf",
+      "url": "https://www.sandestin.com/things-to-do/events/38th-annual-sandestin-gumbo-festival",
+      "recurring": ""
+    },
+    {
+      "title": "Seaside Farmers Market",
+      "start": "2027-01-02T00:00:00",
+      "end": null,
+      "description": "Year-Round \u00b7 Sat 9\u20131 \u00b7 Saturdays year-round, 9 AM\u20131 PM at the Seaside Amphitheater, with a second Tuesday market added each June and July \u00b7 local growers, artisan cheeses and breads, craft chefs, and live acoustic music \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://30a.com/locations/seaside-farmers-market/",
+      "recurring": "Sat"
+    },
+    {
+      "title": "30A Farmers' Market",
+      "start": "2027-01-03T00:00:00",
+      "end": null,
+      "description": "Year-Round \u00b7 Sun 9\u20131 \u00b7 About 30 vendors on Barrett Square every Sunday, 9 AM\u20131 PM \u2014 local produce and micro-greens, Gulf seafood off the boat, artisan breads and sweets, grass-fed beef, tupelo honey \u00b7 pet-friendly \u00b7 a great Sunday-morning outing \u00b7 15-min drive east",
+      "location": "Rosemary Beach",
+      "url": "https://www.visitsouthwalton.com/events/30a-farmers-market-rosemary-beach",
+      "recurring": "Sun"
+    }
+  ],
+  "new_bookings": [
+    {
+      "unit": "sun",
+      "start": "2027-04-03",
+      "end": "2027-04-04"
+    },
+    {
+      "unit": "moon",
+      "start": "2027-04-03",
+      "end": "2027-04-04"
+    },
+    {
+      "unit": "full",
+      "start": "2027-04-03",
+      "end": "2027-04-04"
+    }
+  ],
+  "briefs": [
+    {
+      "id": "avail-sun-2027-01-03",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Sun Jan 3 \u2013 Tue 5 (3 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2027-01-03",
+        "end": "2027-01-06",
+        "nights": 3,
+        "score": 10,
+        "kind": "event_stay",
+        "event_title": "First Day Hike"
+      },
+      "event": null,
+      "event_summary": null,
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/045.jpg",
+      "alt_text": "Aerial view of Golden Sun and the surrounding Seagrove streets, with the Gulf beyond.",
+      "photo_shows": "an aerial of the neighbourhood",
+      "copy": {
+        "instagram": "Golden Sun is open Sun Jan 3 \u2013 Tue 5, three nights to start the year slowly.\n\nCoffee on the covered back patio while the light comes up over Crystal Court.\n\nPelayo public beach access is a three-minute walk straight across Scenic 30A.\n\nThree bedrooms, sleeps 8 \u2014 book direct, link in bio.",
+        "facebook": "Golden Sun has Sun Jan 3 \u2013 Tue 5 open: three quiet nights in Seagrove, with coffee on the back patio in the morning and the public beach access at Pelayo a three-minute walk across Scenic 30A. Live dates and real prices at https://book.sunandmoon30a.com"
+      },
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #Seaside30A #Seagrove #EmeraldCoast #FloridaPanhandle #30AVacation #WinterOn30A",
+      "copy_source": "claude"
+    },
+    {
+      "id": "evergreen-local_guide-739982",
+      "pillar": "local_guide",
+      "prompt": "Share one nearby thing guests ask about (a trail, a table, a beach access) and tie it back to staying at the cottages.",
+      "media_url": "https://sunandmoon30a.com/images/both-cottages.jpg",
+      "alt_text": "Golden Sun and Blue Moon side by side on Crystal Court, seen from the street under palms.",
+      "photo_shows": "both cottages from the street",
+      "copy": {
+        "instagram": "Share one nearby thing guests ask about (a trail, a table, a beach access) and tie it back to staying at the cottages.",
+        "facebook": "Share one nearby thing guests ask about (a trail, a table, a beach access) and tie it back to staying at the cottages."
+      },
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #Seaside30A #Seagrove #EmeraldCoast #FloridaPanhandle",
+      "needs_human_media": true
+    }
+  ],
+  "posts": [
+    {
+      "platform": "meta_instagram",
+      "id": "avail-sun-2027-01-03",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Sun Jan 3 \u2013 Tue 5 (3 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2027-01-03",
+        "end": "2027-01-06",
+        "nights": 3,
+        "score": 10,
+        "kind": "event_stay",
+        "event_title": "First Day Hike"
+      },
+      "event": null,
+      "event_summary": null,
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/045.jpg",
+      "alt_text": "Aerial view of Golden Sun and the surrounding Seagrove streets, with the Gulf beyond.",
+      "photo_shows": "an aerial of the neighbourhood",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #Seaside30A #Seagrove #EmeraldCoast #FloridaPanhandle #30AVacation #WinterOn30A",
+      "copy_source": "claude",
+      "copy": "Golden Sun is open Sun Jan 3 \u2013 Tue 5, three nights to start the year slowly.\n\nCoffee on the covered back patio while the light comes up over Crystal Court.\n\nPelayo public beach access is a three-minute walk straight across Scenic 30A.\n\nThree bedrooms, sleeps 8 \u2014 book direct, link in bio."
+    },
+    {
+      "platform": "meta_instagram",
+      "id": "evergreen-local_guide-739982",
+      "pillar": "local_guide",
+      "prompt": "Share one nearby thing guests ask about (a trail, a table, a beach access) and tie it back to staying at the cottages.",
+      "media_url": "https://sunandmoon30a.com/images/both-cottages.jpg",
+      "alt_text": "Golden Sun and Blue Moon side by side on Crystal Court, seen from the street under palms.",
+      "photo_shows": "both cottages from the street",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #Seaside30A #Seagrove #EmeraldCoast #FloridaPanhandle",
+      "needs_human_media": true,
+      "copy": "Share one nearby thing guests ask about (a trail, a table, a beach access) and tie it back to staying at the cottages."
+    },
+    {
+      "platform": "meta_facebook",
+      "id": "avail-sun-2027-01-03",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Sun Jan 3 \u2013 Tue 5 (3 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2027-01-03",
+        "end": "2027-01-06",
+        "nights": 3,
+        "score": 10,
+        "kind": "event_stay",
+        "event_title": "First Day Hike"
+      },
+      "event": null,
+      "event_summary": null,
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/045.jpg",
+      "alt_text": "Aerial view of Golden Sun and the surrounding Seagrove streets, with the Gulf beyond.",
+      "photo_shows": "an aerial of the neighbourhood",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #Seaside30A #Seagrove #EmeraldCoast #FloridaPanhandle #30AVacation #WinterOn30A",
+      "copy_source": "claude",
+      "copy": "Golden Sun has Sun Jan 3 \u2013 Tue 5 open: three quiet nights in Seagrove, with coffee on the back patio in the morning and the public beach access at Pelayo a three-minute walk across Scenic 30A. Live dates and real prices at https://book.sunandmoon30a.com"
+    },
+    {
+      "platform": "meta_facebook",
+      "id": "evergreen-local_guide-739982",
+      "pillar": "local_guide",
+      "prompt": "Share one nearby thing guests ask about (a trail, a table, a beach access) and tie it back to staying at the cottages.",
+      "media_url": "https://sunandmoon30a.com/images/both-cottages.jpg",
+      "alt_text": "Golden Sun and Blue Moon side by side on Crystal Court, seen from the street under palms.",
+      "photo_shows": "both cottages from the street",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #Seaside30A #Seagrove #EmeraldCoast #FloridaPanhandle",
+      "needs_human_media": true,
+      "copy": "Share one nearby thing guests ask about (a trail, a table, a beach access) and tie it back to staying at the cottages."
+    }
+  ],
+  "busy_map": {
+    "sun": [
+      [
+        "2027-01-01",
+        "2027-01-03"
+      ],
+      [
+        "2027-02-20",
+        "2027-03-15"
+      ],
+      [
+        "2027-03-27",
+        "2027-04-04"
+      ]
+    ],
+    "moon": [
+      [
+        "2027-01-01",
+        "2027-03-01"
+      ],
+      [
+        "2027-04-01",
+        "2027-04-04"
+      ]
+    ],
+    "full": [
+      [
+        "2027-01-01",
+        "2027-03-15"
+      ],
+      [
+        "2027-03-27",
+        "2027-04-04"
+      ]
+    ]
+  }
+}
