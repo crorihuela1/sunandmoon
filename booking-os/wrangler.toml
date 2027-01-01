@@ -31,15 +31,11 @@ directory = "./public"
 [observability]
 enabled = true
 
-# Sync cadence:
-#   */15 * * * *   → availability + rate poll (interim primary; webhook safety net)
-#   10 11,23 * * * → twice-daily FULL validation vs live Vacay (runs forever)
-#                    (11:00 & 23:00 UTC ≈ 6am & 6pm Central)
+# Poll Blue Moon, Golden Sun, and the full property in the first three
+# minutes of each 10-minute cycle, with one listing per invocation.
+# Validation remains twice daily per listing. Balance charges ride :10 only.
 [triggers]
-# */15 sync = ONE property per tick (subrequest-bounded rotation)
-# validation = one property per slot (:10/:30/:50), twice daily; balance
-# charges ride the :10 slot only
-crons = ["*/15 * * * *", "10 11,23 * * *", "30 11,23 * * *", "50 11,23 * * *"]
+crons = ["*/10 * * * *", "1-51/10 * * * *", "2-52/10 * * * *", "10,30,50 11,23 * * *"]
 
 [[routes]]
 pattern = "book.sunandmoon30a.com"
