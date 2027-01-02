@@ -1,0 +1,434 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T18:48:43.167878Z",
+  "pillar_of_day": "availability_spotlight",
+  "active_platforms": [
+    "meta_facebook",
+    "meta_instagram"
+  ],
+  "inactive_platforms": [
+    "google_business_profile",
+    "linkedin",
+    "nextdoor",
+    "pinterest",
+    "threads",
+    "tiktok",
+    "x_twitter",
+    "youtube"
+  ],
+  "open_windows": [
+    {
+      "unit": "sun",
+      "start": "2027-01-03",
+      "end": "2027-02-20",
+      "nights": 48,
+      "score": 67,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "moon",
+      "start": "2027-03-01",
+      "end": "2027-03-18",
+      "nights": 17,
+      "score": 12,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2027-03-15",
+      "end": "2027-03-18",
+      "nights": 3,
+      "score": 0,
+      "kind": "window",
+      "event_title": ""
+    },
+    {
+      "unit": "full",
+      "start": "2027-03-15",
+      "end": "2027-03-18",
+      "nights": 3,
+      "score": 0,
+      "kind": "window",
+      "event_title": ""
+    }
+  ],
+  "top_stays": [
+    {
+      "unit": "sun",
+      "start": "2027-01-14",
+      "end": "2027-01-19",
+      "nights": 5,
+      "score": 16,
+      "kind": "event_stay",
+      "event_title": "30A Songwriters Festival"
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-07",
+      "end": "2027-01-11",
+      "nights": 4,
+      "score": 14,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-08",
+      "end": "2027-01-12",
+      "nights": 4,
+      "score": 14,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-07",
+      "end": "2027-01-10",
+      "nights": 3,
+      "score": 12,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-08",
+      "end": "2027-01-11",
+      "nights": 3,
+      "score": 12,
+      "kind": "weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-14",
+      "end": "2027-01-17",
+      "nights": 3,
+      "score": 12,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-14",
+      "end": "2027-01-18",
+      "nights": 4,
+      "score": 12,
+      "kind": "long_weekend",
+      "event_title": ""
+    },
+    {
+      "unit": "sun",
+      "start": "2027-01-15",
+      "end": "2027-01-18",
+      "nights": 3,
+      "score": 10,
+      "kind": "weekend",
+      "event_title": ""
+    }
+  ],
+  "upcoming_events": [
+    {
+      "title": "30A Songwriters Festival",
+      "start": "2027-01-15T00:00:00",
+      "end": "2027-01-18T00:00:00",
+      "description": "18th annual \u00b7 over 160 songwriters fill 30 intimate listening rooms across Seaside, Rosemary Beach, Alys Beach, WaterColor and Grayton Beach from Friday through Monday, headlined by St. Paul & The Broken Bones, Gillian Welch & David Rawlings and S.G. Goodman. Tickets and the full venue schedule are at 30asongwritersfestival.com \u00b7 benefits the Cultural Arts Alliance \u00b7 5-min walk or drive.",
+      "location": "",
+      "url": "https://www.30asongwritersfestival.com/",
+      "recurring": ""
+    },
+    {
+      "title": "Seaside School Half Marathon & 5K",
+      "start": "2027-02-11T00:00:00",
+      "end": "2027-02-14T00:00:00",
+      "description": "Race weekend through the heart of Seaside \u2014 Taste of the Race Thursday, a kickoff party Friday, the expo and packet pickup Saturday, and race day Sunday the 14th: half marathon at 7 AM, 5K at 7:30 AM \u00b7 benefits Seaside School \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://runsignup.com/Race/FL/Seaside/SeasideSchoolHalfMarathonand5K",
+      "recurring": ""
+    },
+    {
+      "title": "30A Wine Festival",
+      "start": "2027-02-17T00:00:00",
+      "end": "2027-02-21T00:00:00",
+      "description": "Alys Beach's wine week returns for its 15th year \u2014 a wine dinner, an oysters and champagne evening at Arboleda Park, and a Grand Tasting of 80+ wines Saturday afternoon, 3:30\u20136:30 PM, closing with a Sunday ros\u00e9 and croquet finale \u00b7 benefits the Children's Volunteer Health Network \u00b7 15-min drive east",
+      "location": "Alys Beach",
+      "url": "https://www.30awinefestival.com/",
+      "recurring": ""
+    },
+    {
+      "title": "Sandestin Gumbo Festival",
+      "start": "2027-02-19T00:00:00",
+      "end": "2027-02-20T00:00:00",
+      "description": "38th annual \u00b7 a Friday-evening kickoff followed by Saturday's main event, noon\u20134 PM, with unlimited gumbo and Bloody Mary sampling, a cook-off with People's Choice voting, live music and kids' activities \u00b7 35-min drive west",
+      "location": "Village of Baytowne Wharf",
+      "url": "https://www.sandestin.com/things-to-do/events/38th-annual-sandestin-gumbo-festival",
+      "recurring": ""
+    },
+    {
+      "title": "Seaside Farmers Market",
+      "start": "2027-01-02T00:00:00",
+      "end": null,
+      "description": "Year-Round \u00b7 Sat 9\u20131 \u00b7 Saturdays year-round, 9 AM\u20131 PM at the Seaside Amphitheater, with a second Tuesday market added each June and July \u00b7 local growers, artisan cheeses and breads, craft chefs, and live acoustic music \u00b7 5-min walk or drive",
+      "location": "",
+      "url": "https://30a.com/locations/seaside-farmers-market/",
+      "recurring": "Sat"
+    },
+    {
+      "title": "30A Farmers' Market",
+      "start": "2027-01-03T00:00:00",
+      "end": null,
+      "description": "Year-Round \u00b7 Sun 9\u20131 \u00b7 About 30 vendors on Barrett Square every Sunday, 9 AM\u20131 PM \u2014 local produce and micro-greens, Gulf seafood off the boat, artisan breads and sweets, grass-fed beef, tupelo honey \u00b7 pet-friendly \u00b7 a great Sunday-morning outing \u00b7 15-min drive east",
+      "location": "Rosemary Beach",
+      "url": "https://www.visitsouthwalton.com/events/30a-farmers-market-rosemary-beach",
+      "recurring": "Sun"
+    }
+  ],
+  "new_bookings": [
+    {
+      "unit": "sun",
+      "start": "2027-04-04",
+      "end": "2027-04-05"
+    },
+    {
+      "unit": "moon",
+      "start": "2027-04-04",
+      "end": "2027-04-05"
+    },
+    {
+      "unit": "full",
+      "start": "2027-04-04",
+      "end": "2027-04-05"
+    }
+  ],
+  "briefs": [
+    {
+      "id": "avail-moon-2027-03-04",
+      "pillar": "availability_spotlight",
+      "unit": "moon",
+      "unit_label": "Blue Moon",
+      "unit_angle": "stargazing, slow evenings by the fireplace, deep quiet",
+      "open_dates": "Thu Mar 4 \u2013 Sat 6 (3 nights)",
+      "window": {
+        "unit": "moon",
+        "start": "2027-03-04",
+        "end": "2027-03-07",
+        "nights": 3,
+        "score": 6,
+        "kind": "long_weekend",
+        "event_title": ""
+      },
+      "event": null,
+      "event_summary": null,
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/blue-moon/060.jpg",
+      "alt_text": "Blue Moon's kitchen looking through to a bedroom, pendant lights over the counter.",
+      "photo_shows": "the kitchen looking through to a bedroom",
+      "copy": {
+        "instagram": "Blue Moon is open Thu Mar 4 \u2013 Sat 6, three nights.\n\nFully equipped kitchen, three king bedrooms, a fireplace for the slow part of the evening.\n\nYou book straight with us \u2014 live availability, real prices, instant confirmation, no third-party booking fee.\n\nLink in bio to see the dates.",
+        "facebook": "Blue Moon has three nights open, Thu Mar 4 \u2013 Sat 6: a fully equipped kitchen, three king bedrooms and a fireplace for the quiet end of the day. Book direct for live availability, real prices and instant confirmation, with no third-party booking fee \u2014 https://book.sunandmoon30a.com"
+      },
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #Seagrove #EmeraldCoast #FloridaPanhandle #WeekendGetaway #30A #BlueMoonCottage",
+      "copy_source": "claude"
+    },
+    {
+      "id": "avail-sun-2027-01-14",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Thu Jan 14 \u2013 Mon 18 (5 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2027-01-14",
+        "end": "2027-01-19",
+        "nights": 5,
+        "score": 16,
+        "kind": "event_stay",
+        "event_title": "30A Songwriters Festival"
+      },
+      "event": {
+        "title": "30A Songwriters Festival",
+        "start": "2027-01-15T00:00:00",
+        "end": "2027-01-18T00:00:00",
+        "description": "18th annual \u00b7 over 160 songwriters fill 30 intimate listening rooms across Seaside, Rosemary Beach, Alys Beach, WaterColor and Grayton Beach from Friday through Monday, headlined by St. Paul & The Broken Bones, Gillian Welch & David Rawlings and S.G. Goodman. Tickets and the full venue schedule are at 30asongwritersfestival.com \u00b7 benefits the Cultural Arts Alliance \u00b7 5-min walk or drive.",
+        "location": "",
+        "url": "https://www.30asongwritersfestival.com/",
+        "recurring": ""
+      },
+      "event_summary": "30A Songwriters Festival, Jan 15\u201318",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/056.jpg",
+      "alt_text": "A stainless gas grill on Golden Sun's back patio against a weathered wood fence.",
+      "photo_shows": "the gas grill on the back patio",
+      "copy": {
+        "instagram": "Golden Sun is open Thu Jan 14 \u2013 Mon 18, five nights \u2014 the 30A Songwriters Festival runs Jan 15\u201318, five minutes away by walk or car.\n\nOver 160 songwriters in 30 listening rooms across Seaside, WaterColor, Grayton and beyond.\n\nThen home to the covered back patio, the gas grill, and whatever the night needs after that.\n\nLink in bio to book the five nights.",
+        "facebook": "Golden Sun is open Thu Jan 14 \u2013 Mon 18 (5 nights), which lines up with the 30A Songwriters Festival, Jan 15\u201318 \u2014 160-plus songwriters in 30 listening rooms across Seaside, WaterColor and Grayton, a five-minute walk or drive away. Come home after to the covered back patio and the gas grill: https://book.sunandmoon30a.com"
+      },
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #EmeraldCoast #FloridaPanhandle #WeekendGetaway #VacationRental #30ASongwritersFestival #Seagrove",
+      "copy_source": "claude"
+    }
+  ],
+  "posts": [
+    {
+      "platform": "meta_instagram",
+      "id": "avail-moon-2027-03-04",
+      "pillar": "availability_spotlight",
+      "unit": "moon",
+      "unit_label": "Blue Moon",
+      "unit_angle": "stargazing, slow evenings by the fireplace, deep quiet",
+      "open_dates": "Thu Mar 4 \u2013 Sat 6 (3 nights)",
+      "window": {
+        "unit": "moon",
+        "start": "2027-03-04",
+        "end": "2027-03-07",
+        "nights": 3,
+        "score": 6,
+        "kind": "long_weekend",
+        "event_title": ""
+      },
+      "event": null,
+      "event_summary": null,
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/blue-moon/060.jpg",
+      "alt_text": "Blue Moon's kitchen looking through to a bedroom, pendant lights over the counter.",
+      "photo_shows": "the kitchen looking through to a bedroom",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #Seagrove #EmeraldCoast #FloridaPanhandle #WeekendGetaway #30A #BlueMoonCottage",
+      "copy_source": "claude",
+      "copy": "Blue Moon is open Thu Mar 4 \u2013 Sat 6, three nights.\n\nFully equipped kitchen, three king bedrooms, a fireplace for the slow part of the evening.\n\nYou book straight with us \u2014 live availability, real prices, instant confirmation, no third-party booking fee.\n\nLink in bio to see the dates."
+    },
+    {
+      "platform": "meta_instagram",
+      "id": "avail-sun-2027-01-14",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Thu Jan 14 \u2013 Mon 18 (5 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2027-01-14",
+        "end": "2027-01-19",
+        "nights": 5,
+        "score": 16,
+        "kind": "event_stay",
+        "event_title": "30A Songwriters Festival"
+      },
+      "event": {
+        "title": "30A Songwriters Festival",
+        "start": "2027-01-15T00:00:00",
+        "end": "2027-01-18T00:00:00",
+        "description": "18th annual \u00b7 over 160 songwriters fill 30 intimate listening rooms across Seaside, Rosemary Beach, Alys Beach, WaterColor and Grayton Beach from Friday through Monday, headlined by St. Paul & The Broken Bones, Gillian Welch & David Rawlings and S.G. Goodman. Tickets and the full venue schedule are at 30asongwritersfestival.com \u00b7 benefits the Cultural Arts Alliance \u00b7 5-min walk or drive.",
+        "location": "",
+        "url": "https://www.30asongwritersfestival.com/",
+        "recurring": ""
+      },
+      "event_summary": "30A Songwriters Festival, Jan 15\u201318",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/056.jpg",
+      "alt_text": "A stainless gas grill on Golden Sun's back patio against a weathered wood fence.",
+      "photo_shows": "the gas grill on the back patio",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #EmeraldCoast #FloridaPanhandle #WeekendGetaway #VacationRental #30ASongwritersFestival #Seagrove",
+      "copy_source": "claude",
+      "copy": "Golden Sun is open Thu Jan 14 \u2013 Mon 18, five nights \u2014 the 30A Songwriters Festival runs Jan 15\u201318, five minutes away by walk or car.\n\nOver 160 songwriters in 30 listening rooms across Seaside, WaterColor, Grayton and beyond.\n\nThen home to the covered back patio, the gas grill, and whatever the night needs after that.\n\nLink in bio to book the five nights."
+    },
+    {
+      "platform": "meta_facebook",
+      "id": "avail-moon-2027-03-04",
+      "pillar": "availability_spotlight",
+      "unit": "moon",
+      "unit_label": "Blue Moon",
+      "unit_angle": "stargazing, slow evenings by the fireplace, deep quiet",
+      "open_dates": "Thu Mar 4 \u2013 Sat 6 (3 nights)",
+      "window": {
+        "unit": "moon",
+        "start": "2027-03-04",
+        "end": "2027-03-07",
+        "nights": 3,
+        "score": 6,
+        "kind": "long_weekend",
+        "event_title": ""
+      },
+      "event": null,
+      "event_summary": null,
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/blue-moon/060.jpg",
+      "alt_text": "Blue Moon's kitchen looking through to a bedroom, pendant lights over the counter.",
+      "photo_shows": "the kitchen looking through to a bedroom",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #Seagrove #EmeraldCoast #FloridaPanhandle #WeekendGetaway #30A #BlueMoonCottage",
+      "copy_source": "claude",
+      "copy": "Blue Moon has three nights open, Thu Mar 4 \u2013 Sat 6: a fully equipped kitchen, three king bedrooms and a fireplace for the quiet end of the day. Book direct for live availability, real prices and instant confirmation, with no third-party booking fee \u2014 https://book.sunandmoon30a.com"
+    },
+    {
+      "platform": "meta_facebook",
+      "id": "avail-sun-2027-01-14",
+      "pillar": "availability_spotlight",
+      "unit": "sun",
+      "unit_label": "Golden Sun",
+      "unit_angle": "bright mornings, coffee on the back patio, sunset light",
+      "open_dates": "Thu Jan 14 \u2013 Mon 18 (5 nights)",
+      "window": {
+        "unit": "sun",
+        "start": "2027-01-14",
+        "end": "2027-01-19",
+        "nights": 5,
+        "score": 16,
+        "kind": "event_stay",
+        "event_title": "30A Songwriters Festival"
+      },
+      "event": {
+        "title": "30A Songwriters Festival",
+        "start": "2027-01-15T00:00:00",
+        "end": "2027-01-18T00:00:00",
+        "description": "18th annual \u00b7 over 160 songwriters fill 30 intimate listening rooms across Seaside, Rosemary Beach, Alys Beach, WaterColor and Grayton Beach from Friday through Monday, headlined by St. Paul & The Broken Bones, Gillian Welch & David Rawlings and S.G. Goodman. Tickets and the full venue schedule are at 30asongwritersfestival.com \u00b7 benefits the Cultural Arts Alliance \u00b7 5-min walk or drive.",
+        "location": "",
+        "url": "https://www.30asongwritersfestival.com/",
+        "recurring": ""
+      },
+      "event_summary": "30A Songwriters Festival, Jan 15\u201318",
+      "rate": null,
+      "media_url": "https://sunandmoon30a.com/photos/golden-sun/056.jpg",
+      "alt_text": "A stainless gas grill on Golden Sun's back patio against a weathered wood fence.",
+      "photo_shows": "the gas grill on the back patio",
+      "hashtags": "#SunAndMoon30A #StayWithTheSky #EmeraldCoast #FloridaPanhandle #WeekendGetaway #VacationRental #30ASongwritersFestival #Seagrove",
+      "copy_source": "claude",
+      "copy": "Golden Sun is open Thu Jan 14 \u2013 Mon 18 (5 nights), which lines up with the 30A Songwriters Festival, Jan 15\u201318 \u2014 160-plus songwriters in 30 listening rooms across Seaside, WaterColor and Grayton, a five-minute walk or drive away. Come home after to the covered back patio and the gas grill: https://book.sunandmoon30a.com"
+    }
+  ],
+  "busy_map": {
+    "sun": [
+      [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      [
+        "2027-02-20",
+        "2027-03-15"
+      ],
+      [
+        "2027-03-27",
+        "2027-04-05"
+      ]
+    ],
+    "moon": [
+      [
+        "2027-01-02",
+        "2027-03-01"
+      ],
+      [
+        "2027-04-01",
+        "2027-04-05"
+      ]
+    ],
+    "full": [
+      [
+        "2027-01-02",
+        "2027-03-15"
+      ],
+      [
+        "2027-03-27",
+        "2027-04-05"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "platform": "meta_instagram",
+    "status": "skipped",
+    "reason": "missing secrets: IG_BUSINESS_ACCOUNT_ID"
+  },
+  {
+    "platform": "meta_instagram",
+    "status": "held",
+    "reason": "Golden Sun date-specific availability hold (HVAC)"
+  },
+  {
+    "platform": "meta_facebook",
+    "status": "published",
+    "id": "122149067937399910"
+  },
+  {
+    "platform": "meta_facebook",
+    "status": "held",
+    "reason": "Golden Sun date-specific availability hold (HVAC)"
+  }
+]
