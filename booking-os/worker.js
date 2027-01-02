@@ -1621,21 +1621,27 @@ async function runValidation(env, trigger = "cron", propIndex = null) {
 // ---------------------------------------------------------------------
 // Daily sync — availability (365d) + rate sampling (90d, 3-night windows)
 // ---------------------------------------------------------------------
-// SUBREQUEST-BOUNDED sync (2026-08-05): the free Workers plan caps each
-// invocation at 50 subrequests; the old full sync used ~165 and died silently
-// (every cron run logged ok=null). Each tick now syncs ONE property (rotated)
-// with batched writes and a rotating 18-day rate window — ~20 subrequests.
-// Full availability refresh per property every 45 min; full 90-day rate
-// coverage every 5 ticks per property (~3.75 h).
-async function runSync(env, trigger = "cron", tick = null) {
+// Keep each listing in its own invocation to stay within the Workers
+// subrequest budget. The three cron slots form one 10-minute cycle.
+const SYNC_CRON_PROPERTIES = {
+  "*/10 * * * *": "232268",
+  "1-51/10 * * * *": "503319",
+  "2-52/10 * * * *": "507559",
+};
+
+async function runSync(env, trigger = "cron", tick = null, propertyId = null) {
   const [run] = await sb(env, "POST", "/rest/v1/sync_runs",
     { trigger }, { "Prefer": "return=representation" });
   const stats = { properties: 0, blockedRanges: 0, daysWritten: 0, rateQuotes: 0, rateFailures: 0, rotation: null };
   try {
     const allProps = await sb(env, "GET", "/rest/v1/booking_properties?active=eq.true&select=id,slug");
-    const t = tick ?? Math.floor(Date.now() / 900000);           // 15-min tick counter
-    const props = [allProps[t % allProps.length]];               // one property per tick
-    const rateSlice = t % 5;                                     // rotating 18-day rate window
+    const t = tick ?? Math.floor(Date.now() / 900000);
+    const propForTick = propertyId === null
+      ? allProps[t % allProps.length]
+      : allProps.find((prop) => String(prop.id) === propertyId);
+    if (!propForTick) throw new Error("No active listing for sync");
+    const props = [propForTick];
+    const rateSlice = t % 5;
     stats.rotation = `${props[0]?.slug} slice ${rateSlice}`;
     const today = new Date().toISOString().slice(0, 10);
     const horizonAvail = addDays(today, 365);
@@ -2390,7 +2396,7 @@ async function handleHealth(env) {
     sb(env, "GET", "/rest/v1/sync_state?domain=eq.webhook&order=last_success_at.desc.nullslast&limit=1").catch(() => []),
   ]);
   const breakerHours = Number(cfg.stale_breaker_hours);
-  // Cadence-aware staleness: availability syncs every 15 min (breaker window
+  // Cadence-aware staleness: availability polls follow the configured cron (breaker window
   // applies); validation runs twice daily by design, so its healthy window is
   // 13 h — the old 6 h check flagged it red every afternoon between runs.
   const cutoffFor = (domain) =>
@@ -3015,21 +3021,28 @@ export default {
   },
 
   // Cron dispatch (see wrangler.toml [triggers]):
-  //   */15 * * * *  → availability + rate poll (interim primary; webhook safety net)
-  //   10 11,23 * * * → twice-daily FULL validation vs live Vacay (runs forever)
+  //   Three listing-specific slots per 10-minute cycle → availability + rate poll
+  //   10,30,50 11,23 * * * → twice-daily validation per listing
   async scheduled(event, env, ctx) {
     const cron = event.cron || "";
     // Validation slots :10/:30/:50 at 11 & 23 UTC — one property each, so the
     // full twice-daily validation fits the per-invocation subrequest budget.
-    const vm = cron.match(/^(10|30|50) 11,23/);
-    if (vm) {
-      const propIndex = { "10": 0, "30": 1, "50": 2 }[vm[1]];
+    const validationMinute = cron === "10,30,50 11,23 * * *"
+      ? new Date(event.scheduledTime).getUTCMinutes()
+      : Number(cron.match(/^(10|30|50) 11,23 /)?.[1]);
+    if ([10, 30, 50].includes(validationMinute)) {
+      const propIndex = (validationMinute - 10) / 20;
       ctx.waitUntil(runValidation(env, "cron", propIndex).catch((e) => console.log("validation error", e)));
-      if (vm[1] === "10") {
+      if (validationMinute === 10) {
         // balance auto-charge once per validation window (idempotent)
         ctx.waitUntil(runBalanceCharges(env, ctx).catch((e) => console.log("balance charge error", e)));
       }
-    } else {
+    } else if (Object.hasOwn(SYNC_CRON_PROPERTIES, cron)) {
+      const cycle = Math.floor(event.scheduledTime / 600000);
+      ctx.waitUntil(runSync(env, "cron", cycle, SYNC_CRON_PROPERTIES[cron])
+        .catch((e) => console.log("sync error", e)));
+    } else if (cron === "*/15 * * * *") {
+      // Cloudflare can deliver the previous trigger while cron changes propagate.
       ctx.waitUntil(runSync(env, "cron").catch((e) => console.log("sync error", e)));
     }
   },
